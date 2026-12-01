@@ -1,0 +1,9 @@
+# ignore unzipped release build-inputs & local caches
+__pycache__/
+*.pyc
+*.blend1
+*.blend
+process/blender/BUILD-INPUTS.md
+process/blender/citrus_pick_blender/mesh/
+process/blender/citrus_chassis_rough/groups/
+v3_system_upgrade/blender_v3/textures_v3/

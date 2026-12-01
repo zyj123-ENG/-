@@ -7,6 +7,7 @@
 | [需求与申报材料](requirements/) | 项目要求、比赛通知节选、空白申报书模板 |
 | [设计与仿真过程](process/) | Blender 脚本与数据、MATLAB 复算程序和结果、机械与控制原理图 |
 | [研发报告与附件说明](results/) | 控制视觉优化版的公开技术报告、演示分段和附件校验值 |
-| [Release 下载](https://github.com/zyj123-ENG/-/releases/tag/citrus-rover-v1.0) | 1 分 19 秒演示合辑、可编辑 Blender 工程及配套源文件包 |
+| [V3 全系统深化与写实无干涉样机](v3_system_upgrade/) | 同轴解耦轴系还原、真 6 轴可达域/非对称越障 MATLAB&Python 仿真、履带整箱分级打包系统与 V3 零干涉光追工程 |
+| [Release 下载](https://github.com/zyj123-ENG/-/releases) | 演示合辑、V1.0 / V3.0 可编辑 Blender 4.5 LTS 工程及配套构建输入包 |
 
 当前成果以数字样机、几何运动学仿真及控制方案为主。MATLAB 复算和三段 Blender 演示对应报告中的设计工况。

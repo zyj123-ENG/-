@@ -1,0 +1,37 @@
+{
+  "six_axis_arm": {
+    "upper_arm_mm": 344.9,
+    "forearm_mm": 344.8,
+    "wrist_to_grip_mm": 123.2,
+    "total_stretched_from_J2_mm": 812.9,
+    "z_min_mm": 190.8,
+    "z_max_mm": 1132.7,
+    "z_998_mm": 1110.2,
+    "max_radial_from_J1_mm": 725.0,
+    "forward_beyond_front_tire_mm": 520.8,
+    "lateral_beyond_side_tire_mm": 450.8,
+    "obstacle_bypass_yaw_window_6dof_deg": [
+      -45.0,
+      45.0
+    ],
+    "obstacle_bypass_yaw_window_5dof_deg": [
+      -7.5,
+      -5.0
+    ],
+    "coverage_low_canopy_pct": 94.89,
+    "coverage_std_dwarf_cur_pct": 70.73,
+    "coverage_std_dwarf_with_300mm_lift_pct": 95.43
+  },
+  "chassis_and_cart": {
+    "asym_locked_max_gap_mm": 63.94,
+    "asym_decoupled_max_gap_mm": 0.0,
+    "asym_locked_max_roll_deg": 5.09,
+    "asym_decoupled_max_roll_deg": 3.47,
+    "asym_decoupled_max_pitch_deg": 6.02,
+    "steer_carrier_max_tilt_deg": 2.1e-06,
+    "old_cart_min_clearance_mm": 4.34,
+    "new_cart_min_clearance_mm": 70.05,
+    "old_cart_max_pitch_deg": 12.31,
+    "new_cart_max_pitch_deg": 7.88
+  }
+}

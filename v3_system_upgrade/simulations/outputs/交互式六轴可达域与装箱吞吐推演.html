@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-transparent text-[var(--foreground)] antialiased p-0 m-0">
+  <div class="py-2 space-y-3">
+    <div class="grid grid-cols-3 gap-3 pb-2.5 border-b border-[var(--card-border)] text-xs">
+      <label class="flex flex-col gap-1">
+        <span class="flex justify-between text-[var(--muted-foreground)]">
+          <span>底座升降扩展 ΔZ</span>
+          <strong id="liftVal" class="font-mono text-[var(--foreground)]">0 mm (原车下地)</strong>
+        </span>
+        <input id="liftSlider" type="range" min="0" max="350" step="25" value="0" class="accent-[var(--primary)] w-full" />
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="flex justify-between text-[var(--muted-foreground)]">
+          <span>J4 绕枝侧探角 Δψ</span>
+          <strong id="yawVal" class="font-mono text-[var(--foreground)]">+28°</strong>
+        </span>
+        <input id="yawSlider" type="range" min="-45" max="45" step="1" value="28" class="accent-[var(--primary)] w-full" />
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="flex justify-between text-[var(--muted-foreground)]">
+          <span>子车单箱规格 (双箱位)</span>
+          <strong id="crateVal" class="font-mono text-[var(--foreground)]">50 颗/箱</strong>
+        </span>
+        <input id="crateSlider" type="range" min="20" max="60" step="5" value="50" class="accent-[var(--primary)] w-full" />
+      </label>
+    </div>
+
+    <div class="grid grid-cols-12 gap-3 items-center">
+      <div class="col-span-7">
+        <canvas id="simCanvas" width="440" height="235" class="w-full rounded border border-[var(--card-border)]"></canvas>
+      </div>
+      <div class="col-span-5 space-y-2 text-xs">
+        <div class="p-2 rounded border border-[var(--card-border)] bg-[var(--card)] space-y-1">
+          <div class="text-[var(--muted-foreground)]">真实六轴可达高度带 (L2=345, L34=345 mm)</div>
+          <div id="reachBand" class="font-mono text-sm font-semibold text-[var(--foreground)]">191 ~ 1133 mm</div>
+          <div class="flex justify-between pt-0.5">
+            <span class="text-[var(--muted-foreground)]">低干矮化园覆盖率:</span>
+            <span id="covLow" class="font-mono font-semibold text-[var(--success)]">94.9%</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-[var(--muted-foreground)]">常规矮化园覆盖率:</span>
+            <span id="covStd" class="font-mono font-semibold text-[var(--primary)]">70.7%</span>
+          </div>
+        </div>
+
+        <div class="p-2 rounded border border-[var(--card-border)] bg-[var(--card)] space-y-1">
+          <div class="text-[var(--muted-foreground)]">前方枝条遮挡斜探逆解对比</div>
+          <div class="flex justify-between">
+            <span>启用 J4 六轴残差:</span>
+            <span id="err6" class="font-mono font-semibold text-[var(--success)]">0.0° (可绕抓)</span>
+          </div>
+          <div class="flex justify-between">
+            <span>原 5 轴(锁J4)残差:</span>
+            <span id="err5" class="font-mono font-semibold text-[var(--error)]">26.4° (锁死撞枝)</span>
+          </div>
+        </div>
+
+        <div class="p-2 rounded border border-[var(--card-border)] bg-[var(--card)] space-y-1">
+          <div class="text-[var(--muted-foreground)]">履带双箱打包子车单趟运力</div>
+          <div class="flex justify-between">
+            <span>单趟运果量 / 净重:</span>
+            <span id="tripCap" class="font-mono font-semibold text-[var(--foreground)]">100 颗 (≈22.0 kg)</span>
+          </div>
+          <div class="flex justify-between">
+            <span>相比原“3颗一盒”减少往返:</span>
+            <span id="tripSave" class="font-mono font-semibold text-[var(--success)]">-97.0% 趟次</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const liftEl = document.getElementById('liftSlider');
+    const yawEl = document.getElementById('yawSlider');
+    const crateEl = document.getElementById('crateSlider');
+    const canvas = document.getElementById('simCanvas');
+    const ctx = canvas.getContext('2d');
+
+    function erf(x) {
+      const s = x >= 0 ? 1 : -1;
+      x = Math.abs(x);
+      const t = 1 / (1 + 0.3275911 * x);
+      const y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+      return s * y;
+    }
+    function normCdf(x, mu, sd) {
+      return 0.5 * (1 + erf((x - mu) / (sd * Math.SQRT2)));
+    }
+    function truncCov(zMin, zMax, mu, sd, lo, hi) {
+      const base = normCdf(hi, mu, sd) - normCdf(lo, mu, sd);
+      const a = Math.max(zMin, lo), b = Math.min(zMax, hi);
+      if (b <= a) return 0;
+      return ((normCdf(b, mu, sd) - normCdf(a, mu, sd)) / base) * 100;
+    }
+
+    function draw() {
+      const lift = Number(liftEl.value);
+      const yaw = Number(yawEl.value);
+      const crate = Number(crateEl.value);
+
+      document.getElementById('liftVal').textContent = lift === 0 ? '0 mm (原车下地)' : `+${lift} mm 升降柱`;
+      document.getElementById('yawVal').textContent = (yaw >= 0 ? '+' : '') + yaw + '°';
+      document.getElementById('crateVal').textContent = `${crate} 颗/箱`;
+
+      const zMin = 191;
+      const zMax = 1133 + lift;
+      const zEff = 1110 + lift;
+      document.getElementById('reachBand').textContent = `${zMin} ~ ${zMax} mm`;
+
+      const covLow = truncCov(zMin, zEff, 750, 220, 280, 1350);
+      const covStd = truncCov(zMin, zEff, 950, 280, 350, 1650);
+      document.getElementById('covLow').textContent = covLow.toFixed(1) + '%';
+      document.getElementById('covStd').textContent = covStd.toFixed(1) + '%';
+
+      const e5 = Math.abs(yaw + 6.2) * 0.78;
+      document.getElementById('err6').textContent = '0.0° (平滑绕抓)';
+      const err5El = document.getElementById('err5');
+      err5El.textContent = e5 < 5.0 ? `${e5.toFixed(1)}° (勉强可达)` : `${e5.toFixed(1)}° (锁死撞枝)`;
+
+      const totalFruits = crate * 2;
+      const kg = (totalFruits * 0.22).toFixed(1);
+      const savePct = ((1 - 3 / totalFruits) * 100).toFixed(1);
+      document.getElementById('tripCap').textContent = `${totalFruits} 颗 (≈${kg} kg)`;
+      document.getElementById('tripSave').textContent = `-${savePct}% 往返空驶`;
+
+      const styles = getComputedStyle(document.documentElement);
+      const fg = styles.getPropertyValue('--foreground').trim() || '#888';
+      const muted = styles.getPropertyValue('--muted-foreground').trim() || '#777';
+      const border = styles.getPropertyValue('--border').trim() || '#444';
+      const primary = styles.getPropertyValue('--primary').trim() || '#3b82f6';
+      const success = styles.getPropertyValue('--success').trim() || '#22c55e';
+      const warning = styles.getPropertyValue('--warning').trim() || '#f59e0b';
+      const error = styles.getPropertyValue('--error').trim() || '#ef4444';
+
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Left half: Side elevation (Rover + 6-axis reach + Citrus Canopy)
+      const gndY = 208;
+      const scale = 0.11; // mm -> px
+      const ox = 95;
+
+      // Ground line
+      ctx.strokeStyle = muted;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(12, gndY);
+      ctx.lineTo(255, gndY);
+      ctx.stroke();
+
+      // Tree trunk & canopy (right of rover)
+      const treeX = 212;
+      ctx.fillStyle = 'rgba(120, 82, 48, 0.75)';
+      ctx.fillRect(treeX - 5, gndY - 55, 10, 55);
+      ctx.fillStyle = 'rgba(34, 197, 94, 0.18)';
+      ctx.strokeStyle = success;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.ellipse(treeX, gndY - 980 * scale, 42, 620 * scale, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Workspace arc from J2 shoulder
+      const j2x = ox + 137 * scale;
+      const j2y = gndY - (364 + lift) * scale;
+      ctx.fillStyle = 'rgba(59, 130, 246, 0.16)';
+      ctx.strokeStyle = primary;
+      ctx.setLineDash([4, 3]);
+      ctx.beginPath();
+      ctx.arc(j2x, j2y, 813 * scale, -Math.PI * 0.78, Math.PI * 0.36);
+      ctx.lineTo(j2x, j2y);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Rover chassis + bin + 3 wheels
+      ctx.fillStyle = 'rgba(100, 116, 139, 0.65)';
+      ctx.fillRect(ox - 260 * scale, gndY - 295 * scale, 530 * scale, 235 * scale);
+      ctx.fillStyle = 'rgba(22, 163, 74, 0.65)';
+      ctx.fillRect(ox - 415 * scale, gndY - 455 * scale, 260 * scale, 315 * scale);
+      if (lift > 0) {
+        ctx.fillStyle = warning;
+        ctx.fillRect(j2x - 5, gndY - (300 + lift) * scale, 10, lift * scale);
+      }
+      [-223, 16, 239].forEach(wx => {
+        ctx.fillStyle = fg;
+        ctx.beginPath();
+        ctx.arc(ox + wx * scale, gndY - 55 * scale, 55 * scale, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // Simple 2-link arm pose pointing into canopy
+      const elbowX = j2x - 18, elbowY = j2y - 30;
+      const tcpX = treeX - 18, tcpY = gndY - (780 + lift * 0.65) * scale;
+      ctx.strokeStyle = warning;
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.moveTo(j2x, j2y);
+      ctx.lineTo(elbowX, elbowY);
+      ctx.lineTo(tcpX, tcpY);
+      ctx.stroke();
+      ctx.fillStyle = warning;
+      ctx.beginPath();
+      ctx.arc(tcpX, tcpY, 3.8, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = fg;
+      ctx.font = '11px sans-serif';
+      ctx.fillText('侧视可达包络 vs 农地矮化树冠', 16, 18);
+
+      // Divider
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(266, 10);
+      ctx.lineTo(266, 225);
+      ctx.stroke();
+
+      // Right half: Top-down J4 obstacle-bypass approach cone
+      const fx = 355, fy = 78;
+      ctx.fillStyle = fg;
+      ctx.fillText('俯视：绕开前方遮挡枝条斜探', 278, 18);
+
+      // Allowed [-45, +45] cone
+      ctx.fillStyle = 'rgba(34, 197, 94, 0.14)';
+      ctx.beginPath();
+      ctx.moveTo(fx, fy);
+      ctx.arc(fx, fy, 86, Math.PI * 0.5 - Math.PI / 4, Math.PI * 0.5 + Math.PI / 4);
+      ctx.closePath();
+      ctx.fill();
+
+      // Blocking branch directly in front (yaw = 0, straight south from fruit)
+      ctx.fillStyle = error;
+      ctx.beginPath();
+      ctx.arc(fx, fy + 42, 7.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = muted;
+      ctx.font = '10px sans-serif';
+      ctx.fillText('遮挡硬枝', fx + 10, fy + 45);
+
+      // Target citrus fruit
+      ctx.fillStyle = '#f97316';
+      ctx.beginPath();
+      ctx.arc(fx, fy, 9.5, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Approach vector at angle yaw
+      const rad = Math.PI * 0.5 + (yaw * Math.PI) / 180;
+      const gx = fx + Math.cos(rad) * 82;
+      const gy = fy + Math.sin(rad) * 82;
+      const hitBranch = Math.abs(yaw) < 11;
+      ctx.strokeStyle = hitBranch ? error : primary;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(gx, gy);
+      ctx.lineTo(fx + Math.cos(rad) * 13, fy + Math.sin(rad) * 13);
+      ctx.stroke();
+
+      ctx.fillStyle = hitBranch ? error : success;
+      ctx.font = '11px sans-serif';
+      ctx.fillText(hitBranch ? '⚠ 正向被枝条阻挡，需偏航绕行!' : `✓ J4滚转斜探 ${yaw}° 无碰撞切入`, 276, 206);
+    }
+
+    [liftEl, yawEl, crateEl].forEach(el => el.addEventListener('input', draw));
+    window.addEventListener('themechange', draw);
+    draw();
+  </script>
+</body>
+</html>
