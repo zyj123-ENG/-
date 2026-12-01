@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="45.936mm" viewBox="0 0 1160 321">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="77.250" y="30.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">RGB-D </text>
+<text x="151.750" y="30.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">果实观测</text>
+<polygon points="33.00,58.00 285.00,58.00 285.00,240.00 33.00,240.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="221.00,67.00 196.00,103.00 158.00,121.00 138.00,120.00" fill="none" stroke="#000000" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="190.00,106.00 202.00,128.00 224.00,136.00" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="138.00" cy="157.00" r="36.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<polyline points="138.00,121.00 152.00,108.00" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="round"/>
+<polyline points="122.00,157.00 154.00,157.00" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<polyline points="138.00,141.00 138.00,173.00" fill="none" stroke="#000000" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="138.00" cy="157.00" r="2.40" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="81.125" y="270.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">目标像素与深度</text>
+<polyline points="287.00,155.00 322.00,155.00 322.00,50.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="322.00,50.00 353.00,50.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="353.00,50.00 343.14,54.88 343.14,45.12" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="365.00,23.00 740.00,23.00 740.00,81.00 365.00,81.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="496.875" y="40.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">深度反投影</text>
+<text x="441.250" y="66.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">得到相机坐标下的果心</text>
+<polyline points="553.00,87.00 553.00,112.00" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="553.00,112.00 549.00,103.94 557.00,103.94" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="365.00,118.00 740.00,118.00 740.00,176.00 365.00,176.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="485.750" y="135.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">手眼坐标变换</text>
+<text x="407.875" y="161.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">得到机械臂基座坐标下的果心</text>
+<polyline points="553.00,182.00 553.00,207.00" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="553.00,207.00 549.00,198.94 557.00,198.94" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="365.00,213.00 740.00,213.00 740.00,271.00 365.00,271.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="485.750" y="230.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">约束逆运动学</text>
+<text x="419.000" y="256.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">按关节限位和避碰条件选解</text>
+<polyline points="750.00,241.00 820.00,241.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="820.00,241.00 809.25,246.33 809.25,235.67" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="857.625" y="30.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">输出关节角与预抓取位姿</text>
+<polygon points="832.00,259.00 924.00,259.00 924.00,278.00 832.00,278.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="851.00,237.00 904.00,237.00 904.00,259.00 851.00,259.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="870.00,237.00 906.00,148.00 985.00,180.00 1007.00,168.00" fill="none" stroke="#000000" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="870.00" cy="237.00" r="7.00" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<circle cx="906.00" cy="148.00" r="7.00" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<circle cx="985.00" cy="180.00" r="7.00" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="1007.00,168.00 1018.00,153.00 1028.00,153.00" fill="none" stroke="#000000" stroke-width="2.3" stroke-linejoin="round"/>
+<polyline points="1007.00,168.00 1021.00,171.00 1031.00,164.00" fill="none" stroke="#000000" stroke-width="2.3" stroke-linejoin="round"/>
+<circle cx="1095.00" cy="129.00" r="27.00" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+<polyline points="1095.00,102.00 1085.00,80.00 1117.00,65.00" fill="none" stroke="#000000" stroke-width="2.3" stroke-linejoin="round"/>
+<polyline points="1037.00,152.00 1041.80,149.99" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polyline points="1046.22,148.13 1051.02,146.12" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polyline points="1055.44,144.27 1060.24,142.25" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polyline points="1064.67,140.40 1068.00,139.00" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polyline points="1059.00,143.00 1069.00,138.00" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="1069.00,138.00 1064.78,143.58 1062.00,138.03" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="856.625" y="301.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">末端沿接近方向对准果实</text>
+</svg>

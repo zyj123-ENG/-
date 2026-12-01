@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="49.084mm" viewBox="0 0 1160 343">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="177.375" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">（</text>
+<text x="199.625" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">a</text>
+<text x="209.625" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">）</text>
+<text x="231.875" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">J0 </text>
+<text x="257.375" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">基座链传动</text>
+<text x="765.250" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">（</text>
+<text x="787.500" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">b</text>
+<text x="798.750" y="31.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">）腕部同步带张紧</text>
+<polyline points="133.00,120.00 382.00,95.00" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="133.00,206.00 382.00,231.00" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="132.00" cy="163.00" r="43.00" fill="#ffffff" stroke="#000000" stroke-width="2.8"/>
+<circle cx="388.00" cy="163.00" r="68.00" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<circle cx="132.00" cy="163.00" r="12.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<circle cx="388.00" cy="163.00" r="46.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<circle cx="388.00" cy="163.00" r="28.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="87.500" y="83.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">主动链轮</text>
+<text x="343.500" y="69.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">输出链轮</text>
+<polyline points="388.00,193.00 388.00,250.00" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="321.250" y="273.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">交叉滚子轴承</text>
+<polyline points="132.00,207.00 132.00,230.00" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="86.00,238.00 177.00,238.00" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="177.00,238.00 168.94,242.00 168.94,234.00" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="176.00,238.00 86.00,238.00" fill="none" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="86.00,238.00 94.06,234.00 94.06,242.00" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="76.375" y="273.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">中心距可调</text>
+<text x="121.375" y="311.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">调节电机安装位置以张紧链条</text>
+<polyline points="672.00,117.00 753.00,117.00 810.00,137.00 862.00,117.00 1033.00,117.00" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="672.00,207.00 819.00,207.00 891.00,187.00 940.00,207.00 1033.00,207.00" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="672.00" cy="162.00" r="45.00" fill="#ffffff" stroke="#000000" stroke-width="2.8"/>
+<circle cx="672.00" cy="162.00" r="12.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<circle cx="1033.00" cy="162.00" r="45.00" fill="#ffffff" stroke="#000000" stroke-width="2.8"/>
+<circle cx="1033.00" cy="162.00" r="12.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<circle cx="810.00" cy="115.00" r="22.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<circle cx="810.00" cy="115.00" r="5.00" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<circle cx="891.00" cy="210.00" r="22.00" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<circle cx="891.00" cy="210.00" r="5.00" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="627.500" y="86.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">主动带轮</text>
+<text x="988.500" y="86.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">输出带轮</text>
+<text x="879.625" y="69.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">张紧轮</text>
+<polyline points="880.00,73.00 822.00,97.00" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="891.00,233.00 942.00,260.00" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="948.625" y="272.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">张紧轮</text>
+<text x="721.500" y="311.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">带轮共面并检查预紧与包角</text>
+</svg>

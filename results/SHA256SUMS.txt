@@ -1,0 +1,3 @@
+18e0885f822dd45eab39a4b24431dbfb7320d7992f33522543cb8fb423ba8cb8  citrus-rover-demo.mp4
+6da485b6ef78b64c74c98793c44ea4fc6537fb00aae97ccd67b232ebf0193ff4  citrus-rover-sources.zip
+e472f0acbe2e4bf63f21606e57100afbccc7ad54caca0f26cb27d9120501bf7a  citrus-rover-build-inputs.zip

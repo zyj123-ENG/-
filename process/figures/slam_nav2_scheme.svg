@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="47.224mm" viewBox="0 0 1160 330">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="34.00,26.00 316.00,26.00 316.00,108.00 34.00,108.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="86.000" y="51.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">激光扫描与里程计</text>
+<text x="86.625" y="82.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">雷达、轮速、</text>
+<text x="220.125" y="82.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">IMU</text>
+<polygon points="34.00,180.00 316.00,180.00 316.00,262.00 34.00,262.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.875" y="205.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">作业执行与到位反馈</text>
+<text x="86.000" y="236.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">停车、对接、接货</text>
+<polygon points="439.00,26.00 721.00,26.00 721.00,108.00 439.00,108.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="490.750" y="51.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">SLAM </text>
+<text x="558.000" y="51.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">建图与定位</text>
+<text x="479.875" y="82.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">扫描匹配与位姿更新</text>
+<polygon points="439.00,180.00 721.00,180.00 721.00,262.00 439.00,262.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="508.500" y="205.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="Times New Roman,serif" xml:space="preserve">Nav2 </text>
+<text x="562.500" y="205.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">路点导航</text>
+<text x="468.750" y="236.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">路径跟踪、避障和到位</text>
+<polygon points="844.00,26.00 1126.00,26.00 1126.00,108.00 844.00,108.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="918.250" y="51.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">共享果园地图</text>
+<text x="862.625" y="82.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">采摘车和接货车独立定位</text>
+<polygon points="844.00,180.00 1126.00,180.00 1126.00,262.00 844.00,262.00" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<text x="896.000" y="205.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">生成顺序作业队列</text>
+<text x="851.500" y="236.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">按行段编号派发未完成任务</text>
+<polyline points="330.00,67.00 425.00,67.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="425.00,67.00 414.25,72.33 414.25,61.67" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="425.00,221.00 330.00,221.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="330.00,221.00 340.75,215.67 340.75,226.33" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="735.00,67.00 830.00,67.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="830.00,67.00 819.25,72.33 819.25,61.67" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="830.00,221.00 735.00,221.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="735.00,221.00 745.75,215.67 745.75,226.33" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="985.00,116.00 985.00,172.00" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="985.00,172.00 979.67,161.25 990.33,161.25" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="175.00,270.00 175.00,315.00 985.00,315.00" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polyline points="985.00,315.00 985.00,270.00" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round"/>
+<polygon points="985.00,270.00 989.44,278.96 980.56,278.96" fill="#000000" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="357.500" y="293.000" fill="#000000" text-anchor="start" dominant-baseline="middle" font-size="22.1867" font-style="normal" font-family="SimSun,宋体,serif" xml:space="preserve">到位反馈更新行段状态，完成项移出作业队列</text>
+</svg>
