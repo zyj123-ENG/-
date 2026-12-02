@@ -1,0 +1,254 @@
+{
+  "surveyed_orchard_modes": [
+    {
+      "id": "O1_Traditional_Round",
+      "short": "传统乔化圆头园\n(NY/T 975常规)",
+      "standard_ref": "NY/T 975-2006 常规宽皮橘/甜橙老园",
+      "row_plant_m": "3.5×4.0",
+      "tree_h_range_m": [
+        2.5,
+        3.1
+      ],
+      "tree_h_typ_m": 2.8,
+      "trunk_skirt_m": 0.35,
+      "ridge_h_m": 0.1,
+      "notes": "树冠高大郁闭，人工需登梯采收，顶部>2.2m果占比高"
+    },
+    {
+      "id": "O2_Flatland_HighRidge",
+      "short": "江南平地高畦园\n(垄高0.40m沟行)",
+      "standard_ref": "南方多雨区/水田改建高垄排水橘园 (DB33等)",
+      "row_plant_m": "3.0×2.5",
+      "tree_h_range_m": [
+        1.8,
+        2.2
+      ],
+      "tree_h_typ_m": 2.0,
+      "trunk_skirt_m": 0.35,
+      "ridge_h_m": 0.4,
+      "notes": "树体虽矮但起垄高30-50cm，小车若走垄沟则果高整体上移0.4m"
+    },
+    {
+      "id": "O3_Mechanized_DB50",
+      "short": "宜机化标准开心园\n(DB50/T 881)",
+      "standard_ref": "DB50/T 881-2018 机械化柑橘园 & 丘陵矮化实测",
+      "row_plant_m": "3.5×2.5",
+      "tree_h_range_m": [
+        2.0,
+        2.5
+      ],
+      "tree_h_typ_m": 2.2,
+      "trunk_skirt_m": 0.5,
+      "ridge_h_m": 0.12,
+      "notes": "干高40-60cm利农机通行，成年控冠2.0-2.5m"
+    },
+    {
+      "id": "O4_Suzhou_DB3205",
+      "short": "★苏州早熟蜜柑园\n(DB3205/T 061)",
+      "standard_ref": "DB3205/T 061-2018 苏州洞庭山早熟蜜柑规程",
+      "row_plant_m": "3.0×2.5",
+      "tree_h_range_m": [
+        1.65,
+        2.0
+      ],
+      "tree_h_typ_m": 1.85,
+      "trunk_skirt_m": 0.38,
+      "ridge_h_m": 0.06,
+      "notes": "本项目核心对标！规程要求自然开心形、树高严格控制在2.0m以下"
+    },
+    {
+      "id": "O5_Facility_Dwarf",
+      "short": "设施精品控冠园\n(红美人/由良平畦)",
+      "standard_ref": "DB33/T 2302 设施绿色栽培(宽步道浅垄模式)",
+      "row_plant_m": "3.0×2.0",
+      "tree_h_range_m": [
+        1.6,
+        2.0
+      ],
+      "tree_h_typ_m": 1.78,
+      "trunk_skirt_m": 0.35,
+      "ridge_h_m": 0.1,
+      "notes": "大棚控水控梢精细修剪，果实商品价值极高"
+    },
+    {
+      "id": "O6_RootRestrict_YTrellis",
+      "short": "★根域限制/Y字篱壁\n(现代省力化示范园)",
+      "standard_ref": "长三角根域限制箱式/篱壁形 & 日本NARO V型架体系",
+      "row_plant_m": "2.8×1.5",
+      "tree_h_range_m": [
+        1.5,
+        1.85
+      ],
+      "tree_h_typ_m": 1.65,
+      "trunk_skirt_m": 0.35,
+      "ridge_h_m": 0.0,
+      "notes": "叶幕厚仅40-60cm，黄金结果带高度集中于0.40-1.60m，最利机器采收"
+    }
+  ],
+  "robot_benchmarks": [
+    {
+      "team": "华中农业大学 (李善军/鲍秀兰团队)",
+      "chassis": "重型履带底盘 (~1.0m宽)",
+      "lift_type": "液压/丝杠升降台",
+      "reach_z_m": "0.55–2.05",
+      "mass_kg": "~260"
+    },
+    {
+      "team": "西南大学 (陈子文等丘陵柑橘样机)",
+      "chassis": "履带自调平底盘",
+      "lift_type": "立柱升降滑台 + 6轴臂",
+      "reach_z_m": "0.50–1.90",
+      "mass_kg": "~185"
+    },
+    {
+      "team": "江苏大学 (高空/矮化果树采摘样机)",
+      "chassis": "轮/履移动载体",
+      "lift_type": "首轴升降关节 + 旋转腰部",
+      "reach_z_m": "0.60–2.10",
+      "mass_kg": "~210"
+    },
+    {
+      "team": "日本 NARO / 立命馆大学 (温州蜜柑/V架)",
+      "chassis": "紧凑轮式导引车",
+      "lift_type": "垂直升降滑轨 + 双/单臂",
+      "reach_z_m": "0.45–1.75",
+      "mass_kg": "~120"
+    },
+    {
+      "team": "本作品原初样机 M0 (无升降基准)",
+      "chassis": "590×590 六轮解耦月球车",
+      "lift_type": "无升降 (固定J1=300mm)",
+      "reach_z_m": "0.35–0.95 (仰1.12)",
+      "mass_kg": "32.8"
+    },
+    {
+      "team": "★本作品推荐升级 M2 (二级套筒+轻质增程)",
+      "chassis": "590×590 六轮月球车+微驻锄",
+      "lift_type": "内置+450mm二级套筒+臂增110mm",
+      "reach_z_m": "0.35–1.66",
+      "mass_kg": "36.4"
+    }
+  ],
+  "evaluated_rover_configs": [
+    {
+      "code": "M0",
+      "name": "M0 原车无升降基准\n(固定基座+常规驻车)",
+      "lift_mm": 0.0,
+      "arm_ext_mm": 0.0,
+      "crab_close_mm": 0.0,
+      "up_pitch_deg": 10.0,
+      "outrigger_mm": 0.0,
+      "added_mass_kg": 0.0,
+      "stowed_h_mm": 612.0,
+      "z_min_m": 0.36,
+      "z_max_horiz_m": 0.946,
+      "z_max_pitched_m": 1.045,
+      "slope15_margin_mm": 108.9,
+      "critical_rollover_deg": 35.4,
+      "coverage_by_orchard_pct": {
+        "O1_Traditional_Round": 10.8,
+        "O2_Flatland_HighRidge": 5.5,
+        "O3_Mechanized_DB50": 11.7,
+        "O4_Suzhou_DB3205": 31.1,
+        "O5_Facility_Dwarf": 31.8,
+        "O6_RootRestrict_YTrellis": 49.6
+      }
+    },
+    {
+      "code": "M1a",
+      "name": "M1a 零改件策略增效\n(4WS蟹行贴冠+25°仰摘)",
+      "lift_mm": 0.0,
+      "arm_ext_mm": 0.0,
+      "crab_close_mm": 140.0,
+      "up_pitch_deg": 25.0,
+      "outrigger_mm": 0.0,
+      "added_mass_kg": 0.0,
+      "stowed_h_mm": 612.0,
+      "z_min_m": 0.35,
+      "z_max_horiz_m": 1.065,
+      "z_max_pitched_m": 1.185,
+      "slope15_margin_mm": 108.9,
+      "critical_rollover_deg": 35.4,
+      "coverage_by_orchard_pct": {
+        "O1_Traditional_Round": 16.4,
+        "O2_Flatland_HighRidge": 13.0,
+        "O3_Mechanized_DB50": 20.5,
+        "O4_Suzhou_DB3205": 45.2,
+        "O5_Facility_Dwarf": 46.3,
+        "O6_RootRestrict_YTrellis": 66.6
+      }
+    },
+    {
+      "code": "M1b",
+      "name": "M1b 单级立柱丝杠升降\n(+300mm+蟹行贴冠)",
+      "lift_mm": 300.0,
+      "arm_ext_mm": 0.0,
+      "crab_close_mm": 120.0,
+      "up_pitch_deg": 24.0,
+      "outrigger_mm": 0.0,
+      "added_mass_kg": 2.1,
+      "stowed_h_mm": 612.0,
+      "z_min_m": 0.35,
+      "z_max_horiz_m": 1.246,
+      "z_max_pitched_m": 1.385,
+      "slope15_margin_mm": 95.2,
+      "critical_rollover_deg": 30.3,
+      "coverage_by_orchard_pct": {
+        "O1_Traditional_Round": 26.4,
+        "O2_Flatland_HighRidge": 27.2,
+        "O3_Mechanized_DB50": 36.6,
+        "O4_Suzhou_DB3205": 66.3,
+        "O5_Facility_Dwarf": 68.1,
+        "O6_RootRestrict_YTrellis": 87.7
+      }
+    },
+    {
+      "code": "M2",
+      "name": "★M2 推荐二级套筒+轻质增程\n(+450mm+碳臂增110mm+微驻锄)",
+      "lift_mm": 450.0,
+      "arm_ext_mm": 110.0,
+      "crab_close_mm": 120.0,
+      "up_pitch_deg": 25.0,
+      "outrigger_mm": 95.0,
+      "added_mass_kg": 3.6,
+      "stowed_h_mm": 638.0,
+      "z_min_m": 0.35,
+      "z_max_horiz_m": 1.518,
+      "z_max_pitched_m": 1.662,
+      "slope15_margin_mm": 169.3,
+      "critical_rollover_deg": 37.2,
+      "coverage_by_orchard_pct": {
+        "O1_Traditional_Round": 42.6,
+        "O2_Flatland_HighRidge": 51.9,
+        "O3_Mechanized_DB50": 61.3,
+        "O4_Suzhou_DB3205": 90.6,
+        "O5_Facility_Dwarf": 91.9,
+        "O6_RootRestrict_YTrellis": 96.8
+      }
+    },
+    {
+      "code": "M3",
+      "name": "M3 反面警示：重型大剪叉\n(+750mm无支腿高重心)",
+      "lift_mm": 750.0,
+      "arm_ext_mm": 110.0,
+      "crab_close_mm": 120.0,
+      "up_pitch_deg": 25.0,
+      "outrigger_mm": 0.0,
+      "added_mass_kg": 9.2,
+      "stowed_h_mm": 790.0,
+      "z_min_m": 0.38,
+      "z_max_horiz_m": 1.818,
+      "z_max_pitched_m": 1.96,
+      "slope15_margin_mm": 55.2,
+      "critical_rollover_deg": 22.1,
+      "coverage_by_orchard_pct": {
+        "O1_Traditional_Round": 61.0,
+        "O2_Flatland_HighRidge": 79.4,
+        "O3_Mechanized_DB50": 86.2,
+        "O4_Suzhou_DB3205": 96.8,
+        "O5_Facility_Dwarf": 96.8,
+        "O6_RootRestrict_YTrellis": 96.8
+      }
+    }
+  ]
+}
