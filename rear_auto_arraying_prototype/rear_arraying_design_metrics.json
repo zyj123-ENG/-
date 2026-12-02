@@ -1,0 +1,130 @@
+{
+  "rover_total_length_mm": 668.0,
+  "rover_width_stowed_expanded_mm": [
+    590.0,
+    780.0
+  ],
+  "forward_arm_shift_mm": -48.0,
+  "new_j1_x_mm": -185.7,
+  "telescopic_lift_stroke_mm": 450.0,
+  "j1_z_stowed_and_raised_mm": [
+    300.0,
+    750.0
+  ],
+  "high_fruit_1_world_m": [
+    -0.545,
+    0.235,
+    1.415
+  ],
+  "mid_fruit_2_world_m": [
+    -0.615,
+    0.255,
+    1.285
+  ],
+  "ik_position_errors_mm": {
+    "standoff_high_1_42m": 0.113,
+    "grasp_high_1_42m": 0.144,
+    "funnel_quick_drop": 0.24,
+    "grasp_mid_1_29m": 0.085
+  },
+  "rear_magazine_design": {
+    "outer_envelope_mm": [
+      356.0,
+      296.0,
+      286.0
+    ],
+    "x_span_mm": [
+      32.0,
+      388.0
+    ],
+    "capacity_fruits": 60,
+    "layers": 3,
+    "grid_per_layer": "4 lanes x 5 seats = 20 pockets",
+    "lane_y_centers_mm": [
+      -96.0,
+      -32.0,
+      32.0,
+      96.0
+    ],
+    "seat_x_centers_mm": [
+      148.0,
+      198.0,
+      248.0,
+      298.0,
+      348.0
+    ],
+    "lane_gravity_slope_deg": 6.0,
+    "layer_vertical_pitch_mm": 68.0,
+    "active_actuators_count": 2,
+    "actuators": [
+      "1x MG996R/NEMA14 Servo 4-Lane Swing Diverter Nozzle (selects column C1..C4)",
+      "1x NEMA17 + T8x2 Self-Locking Lead-Screw Elevator (indexes Tray Layer L1..L3 by +68 mm)"
+    ]
+  },
+  "keyframes_q_deg": {
+    "q_stowed": [
+      0.0,
+      -34.0,
+      48.0,
+      0.0,
+      -14.0,
+      0.0
+    ],
+    "q_stand1": [
+      -42.559,
+      -39.957,
+      57.041,
+      0.382,
+      6.663,
+      0.0
+    ],
+    "q_pick1": [
+      -38.457,
+      -63.816,
+      85.638,
+      5.25,
+      11.028,
+      0.0
+    ],
+    "q_twist1": [
+      -30.865,
+      -60.161,
+      79.051,
+      5.191,
+      11.248,
+      180.0
+    ],
+    "q_drop1": [
+      -122.35,
+      -9.831,
+      5.967,
+      -18.356,
+      -19.919,
+      60.0
+    ],
+    "q_stand2": [
+      -37.691,
+      -43.241,
+      45.215,
+      -1.096,
+      8.258,
+      0.0
+    ],
+    "q_pick2": [
+      -34.812,
+      -64.993,
+      68.077,
+      1.695,
+      15.556,
+      0.0
+    ],
+    "q_twist2": [
+      -28.002,
+      -62.527,
+      62.172,
+      2.264,
+      18.626,
+      180.0
+    ]
+  }
+}
