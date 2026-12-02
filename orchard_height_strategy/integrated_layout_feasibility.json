@@ -9,7 +9,7 @@
     "rear_tip_15deg_margin_mm": 88.6,
     "o_pivot_unbalanced_moment_nm": 24.9,
     "long_80m_row_efficiency_pct": 98.1,
-    "short_25m_greenhouse_efficiency_pct": 98.1
+    "short_25m_greenhouse_efficiency_pct": 93.3
   },
   {
     "code": "L1",
@@ -45,6 +45,6 @@
     "rear_tip_15deg_margin_mm": 157.8,
     "o_pivot_unbalanced_moment_nm": 4.8,
     "long_80m_row_efficiency_pct": 95.6,
-    "short_25m_greenhouse_efficiency_pct": 95.6
+    "short_25m_greenhouse_efficiency_pct": 85.7
   }
 ]

@@ -135,7 +135,7 @@ def evaluate_layout(lay: dict, slope_deg: float = 15.0):
     else:
         t_swap = 235.0  # Main picker must stop picking and drive 90m round-trip to headland!
     eff_pct = 100.0 * t_pick_batch / (t_pick_batch + t_swap)
-    eff_short_row_pct = 100.0 * t_pick_batch / (t_pick_batch + (18.0 if lay["has_shuttle"] else 65.0))  # 25m greenhouse
+    eff_short_row_pct = 100.0 * t_pick_batch / (t_pick_batch + 65.0)  # Pure standalone single-rover in 25m greenhouse!
 
     return {
         "code": lay["code"],
@@ -196,12 +196,12 @@ def main():
         for x0, w, col, txt in segs:
             ax.barh(y0, w, left=x0, height=0.56, color=col, edgecolor="#0f172a", lw=1.1, alpha=0.90)
             ax.text(x0 + w / 2, y0, txt, ha="center", va="center", fontsize=7.6, color="white", fontweight="bold")
-    ax.set_yticks([1.0, 2.0, 3.0])
+    ax.set_yticks([s[0] for s in schem])
     ax.set_yticklabels([s[1] for s in schem], fontsize=8.5, fontweight="bold")
     ax.set_xlim(-350, 790)
-    ax.set_ylim(0.3, 3.75)
+    ax.set_ylim(0.3, 3.85)
     ax.set_xlabel("主车纵向坐标 X (mm，负向=车头前方，正向=车尾后方)")
-    ax.set_title("(a) 纵向总布置对比：为什么“三段串糖葫芦(L1)”会翻车，而“二段合一替换(L3)”完美适配", fontsize=10.6, fontweight="bold")
+    ax.set_title("(a) 纵向总布置对比：为什么“三段串糖葫芦(L1)”会翻车，而“二段合一替换(L3)”完美适配", fontsize=10.4, fontweight="bold")
     ax.grid(True, axis="x", ls=":", alpha=0.5)
     ax.legend(loc="upper right", fontsize=7.8)
 
@@ -215,16 +215,16 @@ def main():
     b2 = ax.bar(x_i + 0.18, m_rear, width=0.34, color="#ea580c", edgecolor="#0f172a", label="15°上坡满载：防后仰翻车裕度 (mm)")
     ax.axhline(0.0, color="#dc2626", lw=2.0)
     ax.axhline(45.0, color="#dc2626", lw=1.3, ls="--", label="安全稳定红线 (+45 mm)")
-    ax.axhspan(-160, 45, color="#fee2e2", alpha=0.45)
+    ax.axhspan(-45, 45, color="#fee2e2", alpha=0.45)
     for bar in list(b1) + list(b2):
         v = bar.get_height()
-        yt = v + 6 if v >= 0 else v - 18
+        yt = v + 8 if v >= 0 else v - 22
         ax.text(bar.get_x() + bar.get_width() / 2, yt, f"{v:+.0f}", ha="center", fontsize=8.2,
                 fontweight="bold", color="#b91c1c" if v < 45 else "#0f172a")
     ax.set_xticks(x_i)
-    ax.set_xticklabels(["L0 现行主车", "×L1 三段硬串\n(直接后翻!)", "△L2 拉长轴距\n(1.12m大车)", "★L3 二段合一\n(自排匣代散框)"], fontsize=8.3)
-    ax.set_ylabel("纵向抗倾覆稳定裕度 (mm，负值=直接翻车)")
-    ax.set_ylim(-155, 225)
+    ax.set_xticklabels(["L0 现行主车", "×L1 三段硬串\n(逼近后翻!)", "△L2 拉长轴距\n(1.12m大车)", "★L3 二段合一\n(自排匣代散框)"], fontsize=8.3)
+    ax.set_ylabel("纵向抗倾覆稳定裕度 (mm)")
+    ax.set_ylim(-40, 405)
     ax.set_title("(b) 15° 坡道前栽/后仰抗倾覆裕度校核 (L1 严重负裕度翻车!)", fontsize=10.6, fontweight="bold")
     ax.grid(True, axis="y", ls=":", alpha=0.5)
     ax.legend(loc="upper left", fontsize=7.8)
