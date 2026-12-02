@@ -18,7 +18,7 @@
 ## 二、 V3 写实无干涉总装渲染展示（`BVHTree` 三角面碰撞核验 `0` 重叠）
 
 - **12 秒多机位全流程演示视频**：[`renders_v3/citrus_system_v3_realistic_zero_collision.mp4`](./renders_v3/citrus_system_v3_realistic_zero_collision.mp4)
-- **可编辑 Blender 4.5 压缩总装工程（`.blend`）**：见仓库 **[Releases (citrus-rover-v3.0)](https://github.com/zyj123-ENG/-/releases)**。
+- **可编辑 Blender 4.5 总装工程（`.blend`）**可按本页构建步骤在本地生成。V1.0 构建输入见 [Releases](https://github.com/zyj123-ENG/-/releases)。
 
 ### 1. 果园全系统协同作业鸟瞰
 ![果园全系统写实鸟瞰](./renders_v3/render_01_system_overview.png)
