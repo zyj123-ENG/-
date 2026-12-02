@@ -5,7 +5,8 @@
 | 材料 | 内容 |
 | --- | --- |
 | [项目进度与后续任务](docs/项目进度与待办.md) | 当前证据、设计约束、任务顺序和验证交付物 |
-| [底盘通过性与主流小车对比专项](chassis_mobility_study/) | 10款主流UGV横评、同轴解耦vs传统月球车/履带/四轮车多软件仿真(MATLAB+ANSYS+3D-FEM+Blender同场对比) |
+| [底盘通过性与作品设计书专章](chassis_mobility_study/) | 正式版《作品设计书》底盘专章(`.docx`/`.md`)、10款UGV横评及 MATLAB+ANSYS+3D-FEM+Blender 仿真 |
+| [SLAM+视觉摘果方案诊断与前期建模](slam_vision_pre_study/) | “SLAM扫描+颜色判断+扫码摘果”七大工程瓶颈量化剖析、双级闭环改进架构及左前翼写实SLAM前期建模预览 |
 | [2026 深化校核与异常恢复验证](verification_2026/) | P0 三端统一基准、P1 升降/横坡/料箱导向校核、P2 排托检重与对接失败重定位视频及日志 |
 | [需求与申报材料](requirements/) | 项目要求、比赛通知节选、空白申报书模板 |
 | [设计与仿真过程](process/) | Blender 脚本与数据、MATLAB 复算程序和结果、机械与控制原理图 |

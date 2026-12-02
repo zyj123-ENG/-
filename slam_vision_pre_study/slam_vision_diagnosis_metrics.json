@@ -1,0 +1,35 @@
+{
+  "cad_mounting_audit": {
+    "Spot_A_TopDeck_RearRight": {
+      "label": "候选位A：主顶碳板右后宽敞区 (X=+38, Y=+68, Z=300)",
+      "xy_mm": [
+        38.0,
+        68.0
+      ],
+      "total_360_unobstructed_pct": 48.2,
+      "front_230deg_canopy_unobstructed_pct": 50.9
+    },
+    "Spot_B_FrontWing_Left": {
+      "label": "★推荐位B：左前翼空置支撑碳板35 (X=-184, Y=-109, Z=315)",
+      "xy_mm": [
+        -184.0,
+        -109.0
+      ],
+      "total_360_unobstructed_pct": 73.1,
+      "front_230deg_canopy_unobstructed_pct": 85.8
+    }
+  },
+  "error_chain_monte_carlo": {
+    "jaw_capture_tolerance_mm": 8.5,
+    "naive_slam_plus_color_openloop": {
+      "mean_3d_error_mm": 44.8,
+      "p95_3d_error_mm": 100.4,
+      "grasp_success_within_8_5mm_pct": 1.1
+    },
+    "upgraded_slam_plus_wrist_rgbd_closedloop": {
+      "mean_3d_error_mm": 3.09,
+      "p95_3d_error_mm": 5.38,
+      "grasp_success_within_8_5mm_pct": 100.0
+    }
+  }
+}
