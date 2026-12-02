@@ -1,0 +1,12 @@
+﻿seq,t_sec,video_frame,module,event,status,metrics,desc
+1,0.0,1,TASK_MGR,ROW_DISPATCH,INFO,"batch=SZ-20261202-R02-B01, row=R02, target_trees=T04..T06, lift_plan=+200mm",任务层按果园行段下发 R02 采收派单，锁定预定平整交接点 R02-P2
+2,4.5,28,ROVER_NAV,ROUGH_TRAVERSE_ACTIVE_SUSP,OK,"wheel_gap=0.0mm, roll_max=2.9deg, stowed_z=612mm",主车保持收拢低重心(612mm)与活动解耦悬架，零悬空通过非对称车辙到达 T05 采位
+3,11.0,48,ROVER_ACT,PARK_LOCK_AND_LIFT_200MM,OK,"susp_lock=ENGAGED, lift_z=+200mm, lat_margin=142mm",主车驻停闭锁 O 轴电磁插销，梯形丝杠升降台抬升 +200 mm 对准 1.12 m 中上层蜜柑
+4,18.5,78,ROVER_ARM,BYPASS_BLOW_TWIST_PICK,OK,"fruit_D=51.4mm, J4_roll=+26deg, J6_twist=180deg, min_clr=48mm",真6轴脉冲吹叶辨识后侧向绕枝夹持，J5微折弯+J6旋扭断柄，低位柔顺投入后料箱(累计20果达预约阈值)
+5,56.0,108,ROVER_ACT,LIFT_LOWER_AND_DOCK_CALL,INFO,"lift_z=0mm, buffer_count=20, uwb_call=R02-P2",采摘完成后升降基座安全回落至 0 mm，通过 Wi-Fi6/Sub-1GHz 呼叫接货小车驶入对接位
+6,74.2,136,DOCK_CTRL,DOCK_ATTEMPT_1_FAILED,WARN_ABORT,"dy=+92.4mm (>65mm!), dpsi=+7.8deg, gate_cmd=LOCKED_CLOSED",【注入异常】接货车压过湿滑车辙发生侧滑，AprilTag+TOF 检出侧偏 +92.4 mm 超出 ±65 mm 安全框！
+7,74.6,144,SAFETY_ILK,GATE_INTERLOCK_HOLD_AND_BACKOFF,RECOVERY,"gate_angle=0.0deg (100%闭锁防洒), backoff_dist=0.48m",安全联锁强制锁死主车184号料门拒绝开启（零漏果），声光黄红灯告警，指令接货车后退 0.48 m 重对准
+8,83.5,176,DOCK_CTRL,RELOCALIZE_AND_DOCK_SUCCESS,OK,"dy=+9.2mm, dpsi=-1.4deg, dz=+18.0mm (浮动舌自适应补偿)",接货车重识别 AprilTag 修正航向并顺着主车后部喇叭滚轮导入，侧偏压至 9.2 mm，浮动接料舌贴合到位
+9,85.0,196,PACK_LINE,GATE_OPEN_SINGULATE_TRAY_FILL,OK,"gate=-82deg, width_limit=65mm, tray_1=20/20_filled, stress_max=28.1kPa",联锁放行开启料门，经 65 mm 限宽与星轮逐果放行装满 4×5(20格) 缓冲果托，卸毕自动关闸确认
+10,148.0,252,STATION,HEADLAND_WEIGH_SEAL_RECYCLE,OK,"gross_wt=1836g (net=1536g PASS), seal=OK, empty_tray=DISPENSED",接货车驶抵田头光伏站，动力滚筒整托移载至称重台完成检重(1.836kg合格)、自动覆盖封箱并补给空托
+11,172.0,292,TASK_MGR,BATCH_RECORD_COMMIT,DONE,"batch=SZ-20261202-R02-B01, qualified=20, culls=1, dock_retries=1",田头站回写本批次果径/净重/异常重试溯源记录至果园管理层，双车闭环进入下一行段续作

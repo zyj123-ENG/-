@@ -1,0 +1,1094 @@
+{
+  "data_provenance": "仿真先验样本（依据苏州早熟蜜柑规程树高≤2.0m/行距3.0m、丘陵矮化园冠宽1.4-2.0m/坡度5-15°、镇江江心洲蜜桔果径39-59mm文献参数构建，仅作P1/P2算法与机构复算输入，非实地测园数据）",
+  "count": 120,
+  "diameter_range_mm": [
+    39.0,
+    59.0
+  ],
+  "height_range_m": [
+    0.42,
+    1.82
+  ],
+  "samples": [
+    {
+      "fruit_id": "SIM-001",
+      "z_above_track_m": 1.217,
+      "dist_from_default_J0_m": 0.556,
+      "along_row_offset_m": 0.101,
+      "diameter_mm": 52.5,
+      "mass_g": 109.2,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-002",
+      "z_above_track_m": 1.361,
+      "dist_from_default_J0_m": 0.585,
+      "along_row_offset_m": -0.204,
+      "diameter_mm": 49.1,
+      "mass_g": 89.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-003",
+      "z_above_track_m": 1.153,
+      "dist_from_default_J0_m": 0.524,
+      "along_row_offset_m": -0.191,
+      "diameter_mm": 45.4,
+      "mass_g": 70.6,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-004",
+      "z_above_track_m": 1.489,
+      "dist_from_default_J0_m": 0.431,
+      "along_row_offset_m": 0.014,
+      "diameter_mm": 51.4,
+      "mass_g": 102.5,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-005",
+      "z_above_track_m": 0.724,
+      "dist_from_default_J0_m": 0.575,
+      "along_row_offset_m": 0.031,
+      "diameter_mm": 52.2,
+      "mass_g": 107.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-006",
+      "z_above_track_m": 1.352,
+      "dist_from_default_J0_m": 0.485,
+      "along_row_offset_m": 0.196,
+      "diameter_mm": 53.9,
+      "mass_g": 118.2,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-007",
+      "z_above_track_m": 1.105,
+      "dist_from_default_J0_m": 0.53,
+      "along_row_offset_m": 0.157,
+      "diameter_mm": 48.0,
+      "mass_g": 83.5,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-008",
+      "z_above_track_m": 1.414,
+      "dist_from_default_J0_m": 0.519,
+      "along_row_offset_m": -0.105,
+      "diameter_mm": 45.3,
+      "mass_g": 70.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-009",
+      "z_above_track_m": 1.079,
+      "dist_from_default_J0_m": 0.5,
+      "along_row_offset_m": -0.134,
+      "diameter_mm": 46.3,
+      "mass_g": 74.9,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-010",
+      "z_above_track_m": 1.534,
+      "dist_from_default_J0_m": 0.593,
+      "along_row_offset_m": -0.171,
+      "diameter_mm": 44.0,
+      "mass_g": 64.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-011",
+      "z_above_track_m": 0.904,
+      "dist_from_default_J0_m": 0.584,
+      "along_row_offset_m": -0.189,
+      "diameter_mm": 54.6,
+      "mass_g": 122.9,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-012",
+      "z_above_track_m": 0.88,
+      "dist_from_default_J0_m": 0.501,
+      "along_row_offset_m": -0.076,
+      "diameter_mm": 55.6,
+      "mass_g": 129.7,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-013",
+      "z_above_track_m": 1.321,
+      "dist_from_default_J0_m": 0.445,
+      "along_row_offset_m": -0.021,
+      "diameter_mm": 39.7,
+      "mass_g": 47.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-014",
+      "z_above_track_m": 0.957,
+      "dist_from_default_J0_m": 0.595,
+      "along_row_offset_m": 0.169,
+      "diameter_mm": 51.4,
+      "mass_g": 102.5,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-015",
+      "z_above_track_m": 0.921,
+      "dist_from_default_J0_m": 0.498,
+      "along_row_offset_m": -0.095,
+      "diameter_mm": 48.5,
+      "mass_g": 86.1,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-016",
+      "z_above_track_m": 1.295,
+      "dist_from_default_J0_m": 0.577,
+      "along_row_offset_m": -0.209,
+      "diameter_mm": 50.2,
+      "mass_g": 95.5,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-017",
+      "z_above_track_m": 1.16,
+      "dist_from_default_J0_m": 0.425,
+      "along_row_offset_m": -0.033,
+      "diameter_mm": 47.0,
+      "mass_g": 78.4,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-018",
+      "z_above_track_m": 1.376,
+      "dist_from_default_J0_m": 0.635,
+      "along_row_offset_m": 0.05,
+      "diameter_mm": 49.2,
+      "mass_g": 89.9,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-019",
+      "z_above_track_m": 1.82,
+      "dist_from_default_J0_m": 0.553,
+      "along_row_offset_m": 0.151,
+      "diameter_mm": 55.2,
+      "mass_g": 127.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-020",
+      "z_above_track_m": 1.156,
+      "dist_from_default_J0_m": 0.494,
+      "along_row_offset_m": -0.042,
+      "diameter_mm": 47.0,
+      "mass_g": 78.4,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-021",
+      "z_above_track_m": 1.355,
+      "dist_from_default_J0_m": 0.419,
+      "along_row_offset_m": -0.032,
+      "diameter_mm": 45.8,
+      "mass_g": 72.5,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-022",
+      "z_above_track_m": 0.8,
+      "dist_from_default_J0_m": 0.512,
+      "along_row_offset_m": 0.082,
+      "diameter_mm": 39.0,
+      "mass_g": 44.8,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-023",
+      "z_above_track_m": 1.519,
+      "dist_from_default_J0_m": 0.483,
+      "along_row_offset_m": -0.036,
+      "diameter_mm": 52.8,
+      "mass_g": 111.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-024",
+      "z_above_track_m": 0.609,
+      "dist_from_default_J0_m": 0.581,
+      "along_row_offset_m": -0.129,
+      "diameter_mm": 56.5,
+      "mass_g": 136.1,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-025",
+      "z_above_track_m": 1.174,
+      "dist_from_default_J0_m": 0.514,
+      "along_row_offset_m": 0.171,
+      "diameter_mm": 55.2,
+      "mass_g": 127.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-026",
+      "z_above_track_m": 0.42,
+      "dist_from_default_J0_m": 0.406,
+      "along_row_offset_m": 0.132,
+      "diameter_mm": 57.4,
+      "mass_g": 142.7,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-027",
+      "z_above_track_m": 1.086,
+      "dist_from_default_J0_m": 0.604,
+      "along_row_offset_m": -0.075,
+      "diameter_mm": 51.6,
+      "mass_g": 103.7,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-028",
+      "z_above_track_m": 0.749,
+      "dist_from_default_J0_m": 0.424,
+      "along_row_offset_m": 0.134,
+      "diameter_mm": 49.6,
+      "mass_g": 92.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-029",
+      "z_above_track_m": 1.249,
+      "dist_from_default_J0_m": 0.415,
+      "along_row_offset_m": 0.093,
+      "diameter_mm": 49.2,
+      "mass_g": 89.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-030",
+      "z_above_track_m": 0.775,
+      "dist_from_default_J0_m": 0.453,
+      "along_row_offset_m": -0.14,
+      "diameter_mm": 43.1,
+      "mass_g": 60.4,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-031",
+      "z_above_track_m": 1.438,
+      "dist_from_default_J0_m": 0.371,
+      "along_row_offset_m": -0.093,
+      "diameter_mm": 48.1,
+      "mass_g": 84.0,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-032",
+      "z_above_track_m": 0.798,
+      "dist_from_default_J0_m": 0.458,
+      "along_row_offset_m": -0.025,
+      "diameter_mm": 46.9,
+      "mass_g": 77.9,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-033",
+      "z_above_track_m": 1.069,
+      "dist_from_default_J0_m": 0.517,
+      "along_row_offset_m": 0.125,
+      "diameter_mm": 45.9,
+      "mass_g": 73.0,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-034",
+      "z_above_track_m": 1.304,
+      "dist_from_default_J0_m": 0.583,
+      "along_row_offset_m": 0.189,
+      "diameter_mm": 52.9,
+      "mass_g": 111.7,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-035",
+      "z_above_track_m": 1.44,
+      "dist_from_default_J0_m": 0.517,
+      "along_row_offset_m": -0.079,
+      "diameter_mm": 39.9,
+      "mass_g": 47.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-036",
+      "z_above_track_m": 1.362,
+      "dist_from_default_J0_m": 0.509,
+      "along_row_offset_m": -0.112,
+      "diameter_mm": 54.4,
+      "mass_g": 121.5,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-037",
+      "z_above_track_m": 0.782,
+      "dist_from_default_J0_m": 0.47,
+      "along_row_offset_m": -0.097,
+      "diameter_mm": 49.0,
+      "mass_g": 88.8,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-038",
+      "z_above_track_m": 0.859,
+      "dist_from_default_J0_m": 0.561,
+      "along_row_offset_m": 0.157,
+      "diameter_mm": 42.3,
+      "mass_g": 57.1,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-039",
+      "z_above_track_m": 0.954,
+      "dist_from_default_J0_m": 0.639,
+      "along_row_offset_m": -0.047,
+      "diameter_mm": 53.1,
+      "mass_g": 113.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-040",
+      "z_above_track_m": 1.499,
+      "dist_from_default_J0_m": 0.472,
+      "along_row_offset_m": -0.028,
+      "diameter_mm": 55.5,
+      "mass_g": 129.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-041",
+      "z_above_track_m": 1.58,
+      "dist_from_default_J0_m": 0.52,
+      "along_row_offset_m": -0.026,
+      "diameter_mm": 48.6,
+      "mass_g": 86.6,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-042",
+      "z_above_track_m": 0.971,
+      "dist_from_default_J0_m": 0.507,
+      "along_row_offset_m": 0.051,
+      "diameter_mm": 45.2,
+      "mass_g": 69.7,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-043",
+      "z_above_track_m": 1.26,
+      "dist_from_default_J0_m": 0.499,
+      "along_row_offset_m": -0.033,
+      "diameter_mm": 49.7,
+      "mass_g": 92.7,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-044",
+      "z_above_track_m": 0.681,
+      "dist_from_default_J0_m": 0.619,
+      "along_row_offset_m": -0.197,
+      "diameter_mm": 46.3,
+      "mass_g": 74.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-045",
+      "z_above_track_m": 1.497,
+      "dist_from_default_J0_m": 0.55,
+      "along_row_offset_m": 0.125,
+      "diameter_mm": 44.2,
+      "mass_g": 65.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-046",
+      "z_above_track_m": 0.541,
+      "dist_from_default_J0_m": 0.468,
+      "along_row_offset_m": 0.021,
+      "diameter_mm": 49.3,
+      "mass_g": 90.4,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-047",
+      "z_above_track_m": 1.82,
+      "dist_from_default_J0_m": 0.471,
+      "along_row_offset_m": 0.118,
+      "diameter_mm": 48.8,
+      "mass_g": 87.7,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-048",
+      "z_above_track_m": 0.843,
+      "dist_from_default_J0_m": 0.426,
+      "along_row_offset_m": -0.213,
+      "diameter_mm": 45.7,
+      "mass_g": 72.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-049",
+      "z_above_track_m": 1.466,
+      "dist_from_default_J0_m": 0.431,
+      "along_row_offset_m": -0.202,
+      "diameter_mm": 48.0,
+      "mass_g": 83.5,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-050",
+      "z_above_track_m": 1.396,
+      "dist_from_default_J0_m": 0.624,
+      "along_row_offset_m": -0.117,
+      "diameter_mm": 45.0,
+      "mass_g": 68.8,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-051",
+      "z_above_track_m": 1.398,
+      "dist_from_default_J0_m": 0.49,
+      "along_row_offset_m": -0.068,
+      "diameter_mm": 45.1,
+      "mass_g": 69.2,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-052",
+      "z_above_track_m": 1.131,
+      "dist_from_default_J0_m": 0.549,
+      "along_row_offset_m": -0.125,
+      "diameter_mm": 49.6,
+      "mass_g": 92.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-053",
+      "z_above_track_m": 1.418,
+      "dist_from_default_J0_m": 0.586,
+      "along_row_offset_m": -0.182,
+      "diameter_mm": 47.3,
+      "mass_g": 79.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-054",
+      "z_above_track_m": 1.028,
+      "dist_from_default_J0_m": 0.56,
+      "along_row_offset_m": 0.088,
+      "diameter_mm": 46.9,
+      "mass_g": 77.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-055",
+      "z_above_track_m": 0.993,
+      "dist_from_default_J0_m": 0.443,
+      "along_row_offset_m": 0.052,
+      "diameter_mm": 52.8,
+      "mass_g": 111.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-056",
+      "z_above_track_m": 1.097,
+      "dist_from_default_J0_m": 0.58,
+      "along_row_offset_m": 0.065,
+      "diameter_mm": 46.2,
+      "mass_g": 74.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-057",
+      "z_above_track_m": 0.771,
+      "dist_from_default_J0_m": 0.429,
+      "along_row_offset_m": 0.162,
+      "diameter_mm": 47.4,
+      "mass_g": 80.4,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-058",
+      "z_above_track_m": 0.671,
+      "dist_from_default_J0_m": 0.482,
+      "along_row_offset_m": -0.179,
+      "diameter_mm": 48.9,
+      "mass_g": 88.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-059",
+      "z_above_track_m": 0.823,
+      "dist_from_default_J0_m": 0.466,
+      "along_row_offset_m": 0.214,
+      "diameter_mm": 49.1,
+      "mass_g": 89.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-060",
+      "z_above_track_m": 1.329,
+      "dist_from_default_J0_m": 0.524,
+      "along_row_offset_m": 0.194,
+      "diameter_mm": 55.2,
+      "mass_g": 127.0,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-061",
+      "z_above_track_m": 1.297,
+      "dist_from_default_J0_m": 0.52,
+      "along_row_offset_m": 0.191,
+      "diameter_mm": 41.3,
+      "mass_g": 53.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-062",
+      "z_above_track_m": 0.781,
+      "dist_from_default_J0_m": 0.507,
+      "along_row_offset_m": -0.046,
+      "diameter_mm": 54.3,
+      "mass_g": 120.8,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-063",
+      "z_above_track_m": 0.961,
+      "dist_from_default_J0_m": 0.589,
+      "along_row_offset_m": -0.168,
+      "diameter_mm": 39.5,
+      "mass_g": 46.5,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-064",
+      "z_above_track_m": 1.382,
+      "dist_from_default_J0_m": 0.524,
+      "along_row_offset_m": -0.19,
+      "diameter_mm": 44.6,
+      "mass_g": 67.0,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-065",
+      "z_above_track_m": 0.788,
+      "dist_from_default_J0_m": 0.452,
+      "along_row_offset_m": 0.058,
+      "diameter_mm": 42.1,
+      "mass_g": 56.3,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-066",
+      "z_above_track_m": 0.735,
+      "dist_from_default_J0_m": 0.505,
+      "along_row_offset_m": -0.006,
+      "diameter_mm": 41.2,
+      "mass_g": 52.8,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-067",
+      "z_above_track_m": 1.082,
+      "dist_from_default_J0_m": 0.438,
+      "along_row_offset_m": -0.132,
+      "diameter_mm": 49.1,
+      "mass_g": 89.3,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-068",
+      "z_above_track_m": 1.431,
+      "dist_from_default_J0_m": 0.583,
+      "along_row_offset_m": 0.095,
+      "diameter_mm": 48.8,
+      "mass_g": 87.7,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-069",
+      "z_above_track_m": 0.858,
+      "dist_from_default_J0_m": 0.569,
+      "along_row_offset_m": 0.165,
+      "diameter_mm": 48.4,
+      "mass_g": 85.6,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-070",
+      "z_above_track_m": 1.387,
+      "dist_from_default_J0_m": 0.397,
+      "along_row_offset_m": 0.186,
+      "diameter_mm": 49.9,
+      "mass_g": 93.8,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-071",
+      "z_above_track_m": 1.532,
+      "dist_from_default_J0_m": 0.398,
+      "along_row_offset_m": -0.215,
+      "diameter_mm": 46.2,
+      "mass_g": 74.4,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-072",
+      "z_above_track_m": 1.497,
+      "dist_from_default_J0_m": 0.424,
+      "along_row_offset_m": -0.003,
+      "diameter_mm": 52.3,
+      "mass_g": 108.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-073",
+      "z_above_track_m": 1.132,
+      "dist_from_default_J0_m": 0.526,
+      "along_row_offset_m": 0.153,
+      "diameter_mm": 49.3,
+      "mass_g": 90.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-074",
+      "z_above_track_m": 1.297,
+      "dist_from_default_J0_m": 0.449,
+      "along_row_offset_m": 0.123,
+      "diameter_mm": 45.6,
+      "mass_g": 71.6,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-075",
+      "z_above_track_m": 1.173,
+      "dist_from_default_J0_m": 0.487,
+      "along_row_offset_m": 0.147,
+      "diameter_mm": 51.3,
+      "mass_g": 101.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-076",
+      "z_above_track_m": 1.029,
+      "dist_from_default_J0_m": 0.473,
+      "along_row_offset_m": 0.05,
+      "diameter_mm": 47.1,
+      "mass_g": 78.9,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-077",
+      "z_above_track_m": 0.42,
+      "dist_from_default_J0_m": 0.434,
+      "along_row_offset_m": -0.004,
+      "diameter_mm": 53.6,
+      "mass_g": 116.2,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-078",
+      "z_above_track_m": 1.09,
+      "dist_from_default_J0_m": 0.507,
+      "along_row_offset_m": 0.04,
+      "diameter_mm": 45.5,
+      "mass_g": 71.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-079",
+      "z_above_track_m": 0.793,
+      "dist_from_default_J0_m": 0.391,
+      "along_row_offset_m": -0.208,
+      "diameter_mm": 53.0,
+      "mass_g": 112.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-080",
+      "z_above_track_m": 0.811,
+      "dist_from_default_J0_m": 0.482,
+      "along_row_offset_m": 0.207,
+      "diameter_mm": 52.3,
+      "mass_g": 108.0,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-081",
+      "z_above_track_m": 0.515,
+      "dist_from_default_J0_m": 0.496,
+      "along_row_offset_m": -0.131,
+      "diameter_mm": 51.0,
+      "mass_g": 100.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-082",
+      "z_above_track_m": 0.848,
+      "dist_from_default_J0_m": 0.514,
+      "along_row_offset_m": -0.078,
+      "diameter_mm": 49.2,
+      "mass_g": 89.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-083",
+      "z_above_track_m": 1.284,
+      "dist_from_default_J0_m": 0.544,
+      "along_row_offset_m": -0.064,
+      "diameter_mm": 47.7,
+      "mass_g": 81.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-084",
+      "z_above_track_m": 1.597,
+      "dist_from_default_J0_m": 0.587,
+      "along_row_offset_m": 0.049,
+      "diameter_mm": 45.9,
+      "mass_g": 73.0,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-085",
+      "z_above_track_m": 1.729,
+      "dist_from_default_J0_m": 0.464,
+      "along_row_offset_m": 0.059,
+      "diameter_mm": 52.7,
+      "mass_g": 110.5,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-086",
+      "z_above_track_m": 0.697,
+      "dist_from_default_J0_m": 0.486,
+      "along_row_offset_m": -0.141,
+      "diameter_mm": 48.8,
+      "mass_g": 87.7,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-087",
+      "z_above_track_m": 1.61,
+      "dist_from_default_J0_m": 0.544,
+      "along_row_offset_m": 0.005,
+      "diameter_mm": 55.0,
+      "mass_g": 125.6,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-088",
+      "z_above_track_m": 1.038,
+      "dist_from_default_J0_m": 0.482,
+      "along_row_offset_m": 0.169,
+      "diameter_mm": 54.7,
+      "mass_g": 123.5,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-089",
+      "z_above_track_m": 1.426,
+      "dist_from_default_J0_m": 0.529,
+      "along_row_offset_m": 0.052,
+      "diameter_mm": 54.8,
+      "mass_g": 124.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-090",
+      "z_above_track_m": 1.174,
+      "dist_from_default_J0_m": 0.454,
+      "along_row_offset_m": -0.135,
+      "diameter_mm": 44.8,
+      "mass_g": 67.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-091",
+      "z_above_track_m": 0.71,
+      "dist_from_default_J0_m": 0.626,
+      "along_row_offset_m": -0.098,
+      "diameter_mm": 50.3,
+      "mass_g": 96.1,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-092",
+      "z_above_track_m": 0.886,
+      "dist_from_default_J0_m": 0.411,
+      "along_row_offset_m": 0.126,
+      "diameter_mm": 47.1,
+      "mass_g": 78.9,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-093",
+      "z_above_track_m": 1.186,
+      "dist_from_default_J0_m": 0.362,
+      "along_row_offset_m": -0.093,
+      "diameter_mm": 45.4,
+      "mass_g": 70.6,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-094",
+      "z_above_track_m": 1.387,
+      "dist_from_default_J0_m": 0.478,
+      "along_row_offset_m": 0.203,
+      "diameter_mm": 58.9,
+      "mass_g": 154.2,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-095",
+      "z_above_track_m": 0.955,
+      "dist_from_default_J0_m": 0.648,
+      "along_row_offset_m": 0.039,
+      "diameter_mm": 47.0,
+      "mass_g": 78.4,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-096",
+      "z_above_track_m": 1.186,
+      "dist_from_default_J0_m": 0.453,
+      "along_row_offset_m": -0.077,
+      "diameter_mm": 39.2,
+      "mass_g": 45.5,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-097",
+      "z_above_track_m": 1.413,
+      "dist_from_default_J0_m": 0.547,
+      "along_row_offset_m": 0.211,
+      "diameter_mm": 59.0,
+      "mass_g": 155.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-098",
+      "z_above_track_m": 1.072,
+      "dist_from_default_J0_m": 0.591,
+      "along_row_offset_m": -0.108,
+      "diameter_mm": 44.9,
+      "mass_g": 68.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-099",
+      "z_above_track_m": 1.17,
+      "dist_from_default_J0_m": 0.566,
+      "along_row_offset_m": -0.177,
+      "diameter_mm": 48.7,
+      "mass_g": 87.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-100",
+      "z_above_track_m": 0.736,
+      "dist_from_default_J0_m": 0.661,
+      "along_row_offset_m": -0.126,
+      "diameter_mm": 53.6,
+      "mass_g": 116.2,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-101",
+      "z_above_track_m": 0.813,
+      "dist_from_default_J0_m": 0.472,
+      "along_row_offset_m": -0.219,
+      "diameter_mm": 53.8,
+      "mass_g": 117.5,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-102",
+      "z_above_track_m": 1.208,
+      "dist_from_default_J0_m": 0.438,
+      "along_row_offset_m": -0.041,
+      "diameter_mm": 52.8,
+      "mass_g": 111.1,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-103",
+      "z_above_track_m": 1.291,
+      "dist_from_default_J0_m": 0.602,
+      "along_row_offset_m": -0.078,
+      "diameter_mm": 51.3,
+      "mass_g": 101.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-104",
+      "z_above_track_m": 1.067,
+      "dist_from_default_J0_m": 0.431,
+      "along_row_offset_m": -0.134,
+      "diameter_mm": 48.1,
+      "mass_g": 84.0,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-105",
+      "z_above_track_m": 0.601,
+      "dist_from_default_J0_m": 0.504,
+      "along_row_offset_m": -0.136,
+      "diameter_mm": 49.2,
+      "mass_g": 89.9,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-106",
+      "z_above_track_m": 1.616,
+      "dist_from_default_J0_m": 0.598,
+      "along_row_offset_m": -0.184,
+      "diameter_mm": 41.1,
+      "mass_g": 52.4,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-107",
+      "z_above_track_m": 1.679,
+      "dist_from_default_J0_m": 0.552,
+      "along_row_offset_m": 0.059,
+      "diameter_mm": 50.0,
+      "mass_g": 94.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-108",
+      "z_above_track_m": 1.141,
+      "dist_from_default_J0_m": 0.544,
+      "along_row_offset_m": 0.173,
+      "diameter_mm": 48.8,
+      "mass_g": 87.7,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-109",
+      "z_above_track_m": 0.906,
+      "dist_from_default_J0_m": 0.548,
+      "along_row_offset_m": -0.127,
+      "diameter_mm": 52.2,
+      "mass_g": 107.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-110",
+      "z_above_track_m": 0.837,
+      "dist_from_default_J0_m": 0.412,
+      "along_row_offset_m": -0.085,
+      "diameter_mm": 50.1,
+      "mass_g": 94.9,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-111",
+      "z_above_track_m": 0.562,
+      "dist_from_default_J0_m": 0.453,
+      "along_row_offset_m": 0.031,
+      "diameter_mm": 42.6,
+      "mass_g": 58.4,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-112",
+      "z_above_track_m": 1.255,
+      "dist_from_default_J0_m": 0.509,
+      "along_row_offset_m": 0.216,
+      "diameter_mm": 55.1,
+      "mass_g": 126.3,
+      "occlusion": "软叶重遮(40-65%)"
+    },
+    {
+      "fruit_id": "SIM-113",
+      "z_above_track_m": 1.184,
+      "dist_from_default_J0_m": 0.679,
+      "along_row_offset_m": 0.036,
+      "diameter_mm": 45.3,
+      "mass_g": 70.2,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-114",
+      "z_above_track_m": 0.566,
+      "dist_from_default_J0_m": 0.521,
+      "along_row_offset_m": -0.044,
+      "diameter_mm": 49.1,
+      "mass_g": 89.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-115",
+      "z_above_track_m": 0.584,
+      "dist_from_default_J0_m": 0.412,
+      "along_row_offset_m": 0.109,
+      "diameter_mm": 42.1,
+      "mass_g": 56.3,
+      "occlusion": "无遮挡"
+    },
+    {
+      "fruit_id": "SIM-116",
+      "z_above_track_m": 1.359,
+      "dist_from_default_J0_m": 0.509,
+      "along_row_offset_m": -0.181,
+      "diameter_mm": 51.7,
+      "mass_g": 104.3,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-117",
+      "z_above_track_m": 1.447,
+      "dist_from_default_J0_m": 0.509,
+      "along_row_offset_m": -0.111,
+      "diameter_mm": 52.6,
+      "mass_g": 109.8,
+      "occlusion": "软叶轻遮(<40%)"
+    },
+    {
+      "fruit_id": "SIM-118",
+      "z_above_track_m": 0.912,
+      "dist_from_default_J0_m": 0.49,
+      "along_row_offset_m": -0.146,
+      "diameter_mm": 49.3,
+      "mass_g": 90.4,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-119",
+      "z_above_track_m": 0.42,
+      "dist_from_default_J0_m": 0.558,
+      "along_row_offset_m": 0.146,
+      "diameter_mm": 39.0,
+      "mass_g": 44.8,
+      "occlusion": "侧方细枝遮挡"
+    },
+    {
+      "fruit_id": "SIM-120",
+      "z_above_track_m": 0.49,
+      "dist_from_default_J0_m": 0.505,
+      "along_row_offset_m": 0.025,
+      "diameter_mm": 50.2,
+      "mass_g": 95.5,
+      "occlusion": "侧方细枝遮挡"
+    }
+  ]
+}

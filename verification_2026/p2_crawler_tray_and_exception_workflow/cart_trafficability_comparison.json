@@ -1,0 +1,107 @@
+{
+  "three_load_comparison": [
+    {
+      "state_id": "empty",
+      "state_name": "空载(2空托)",
+      "total_mass_kg": 19.2,
+      "min_belly_clearance_mm": 41.5,
+      "peak_uneven_roll_deg": 2.86,
+      "roll_on_12deg_cross_slope_deg": 14.9,
+      "critical_tip_over_deg": 59.5,
+      "traction_req_12deg_N": 55.7,
+      "soil_shear_cap_N": 670.4,
+      "traction_safety_factor": 12.03,
+      "estimated_slip_pct": 1.5,
+      "min_docking_box_m": [
+        1.18,
+        0.68
+      ],
+      "headland_turn_diameter_m": 1.24
+    },
+    {
+      "state_id": "eccentric",
+      "state_name": "单托偏载(前满+偏心)",
+      "total_mass_kg": 21.1,
+      "min_belly_clearance_mm": 39.4,
+      "peak_uneven_roll_deg": 2.95,
+      "roll_on_12deg_cross_slope_deg": 14.9,
+      "critical_tip_over_deg": 51.7,
+      "traction_req_12deg_N": 61.3,
+      "soil_shear_cap_N": 679.3,
+      "traction_safety_factor": 11.09,
+      "estimated_slip_pct": 1.6,
+      "min_docking_box_m": [
+        1.18,
+        0.68
+      ],
+      "headland_turn_diameter_m": 1.24
+    },
+    {
+      "state_id": "full_dual",
+      "state_name": "双托满载(40果)",
+      "total_mass_kg": 23.0,
+      "min_belly_clearance_mm": 37.2,
+      "peak_uneven_roll_deg": 2.8,
+      "roll_on_12deg_cross_slope_deg": 14.8,
+      "critical_tip_over_deg": 53.1,
+      "traction_req_12deg_N": 66.8,
+      "soil_shear_cap_N": 688.1,
+      "traction_safety_factor": 10.31,
+      "estimated_slip_pct": 1.7,
+      "min_docking_box_m": [
+        1.18,
+        0.68
+      ],
+      "headland_turn_diameter_m": 1.24
+    }
+  ],
+  "v1_small_wheel_reference": {
+    "state_name": "初代小轮接货车对照(R=33mm)",
+    "min_belly_clearance_mm": -21.0,
+    "note": "在+45mm凸起处腹部发生21mm硬托底干涉，无法带载通过真实果园车辙路"
+  },
+  "cart_capability_thresholds": {
+    "min_clear_width_m": 0.78,
+    "max_slope_deg": 14.0,
+    "max_bump_mm": 65.0
+  },
+  "narrow_row_replanning_cases": [
+    {
+      "row": "Row-01",
+      "clear_w_m": 1.18,
+      "slope_deg": 5.5,
+      "bump_mm": 38,
+      "mode": "行内跟车伴随交接",
+      "replan": false,
+      "handoff_pt": "行内驻车点 R01-P3 (X=-4.2m)"
+    },
+    {
+      "row": "Row-02",
+      "clear_w_m": 1.05,
+      "slope_deg": 8.0,
+      "bump_mm": 45,
+      "mode": "行内预约平整点交接",
+      "replan": false,
+      "handoff_pt": "行内宽敞段 R02-P2 (X=-2.5m)"
+    },
+    {
+      "row": "Row-03(窄陡瓶颈)",
+      "clear_w_m": 0.71,
+      "slope_deg": 15.8,
+      "bump_mm": 55,
+      "mode": "触发重规划 -> 地头平整区交接!",
+      "replan": true,
+      "trigger_reason": "枝叶净宽0.71m<0.78m阈值 且 局部坡度15.8°>14.0°满载上限",
+      "handoff_pt": "南地头硬化交接点 H-03 (X=+2.4m)"
+    },
+    {
+      "row": "Row-04",
+      "clear_w_m": 0.96,
+      "slope_deg": 10.2,
+      "bump_mm": 42,
+      "mode": "行端预留缓冲湾交接",
+      "replan": false,
+      "handoff_pt": "行端缓冲点 R04-P1 (X=+0.8m)"
+    }
+  ]
+}

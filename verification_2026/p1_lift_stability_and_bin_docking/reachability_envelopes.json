@@ -1,0 +1,20 @@
+{
+  "d_J0=0.40m": {
+    "base_0mm_near_horiz_max_z_m": 0.99,
+    "base_0mm_angled30_max_z_m": 1.02,
+    "lift_200mm_near_horiz_max_z_m": 1.19,
+    "lift_300mm_near_horiz_max_z_m": 1.29
+  },
+  "d_J0=0.50m": {
+    "base_0mm_near_horiz_max_z_m": 0.93,
+    "base_0mm_angled30_max_z_m": 0.96,
+    "lift_200mm_near_horiz_max_z_m": 1.13,
+    "lift_300mm_near_horiz_max_z_m": 1.23
+  },
+  "d_J0=0.60m": {
+    "base_0mm_near_horiz_max_z_m": 0.84,
+    "base_0mm_angled30_max_z_m": 0.86,
+    "lift_200mm_near_horiz_max_z_m": 1.04,
+    "lift_300mm_near_horiz_max_z_m": 1.14
+  }
+}

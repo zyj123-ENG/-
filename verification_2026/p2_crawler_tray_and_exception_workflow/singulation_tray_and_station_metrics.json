@@ -1,0 +1,90 @@
+{
+  "tray_grid_selection": [
+    {
+      "grid": "3×4 = 12格",
+      "rows": 3,
+      "cols": 4,
+      "pitch_x": 86.0,
+      "pitch_y": 90.0,
+      "pocket_d": 68.0,
+      "cells": 12,
+      "fits_max_59mm_without_squeeze": true,
+      "prevents_39mm_double_fill": true,
+      "mean_net_fruit_kg": 0.91,
+      "max_gross_tray_kg": 1.68,
+      "ergonomic_and_sealing_ok": true
+    },
+    {
+      "grid": "4×5 = 20格 [优选]",
+      "rows": 4,
+      "cols": 5,
+      "pitch_x": 69.0,
+      "pitch_y": 68.0,
+      "pocket_d": 61.5,
+      "cells": 20,
+      "fits_max_59mm_without_squeeze": true,
+      "prevents_39mm_double_fill": true,
+      "mean_net_fruit_kg": 1.52,
+      "max_gross_tray_kg": 2.6,
+      "ergonomic_and_sealing_ok": true
+    },
+    {
+      "grid": "5×6 = 30格",
+      "rows": 5,
+      "cols": 6,
+      "pitch_x": 57.5,
+      "pitch_y": 55.0,
+      "pocket_d": 53.0,
+      "cells": 30,
+      "fits_max_59mm_without_squeeze": false,
+      "prevents_39mm_double_fill": true,
+      "mean_net_fruit_kg": 2.28,
+      "max_gross_tray_kg": 3.75,
+      "ergonomic_and_sealing_ok": false
+    }
+  ],
+  "singulation_1000_trial": {
+    "guide_channel_width_mm": 65.0,
+    "total_fruits_fed": 1046,
+    "qualified_fruits_packed": 1000,
+    "culled_fruits": 46,
+    "throat_jam_events": 8,
+    "jam_auto_recovered": 8,
+    "jam_recovery_success_pct": 100.0,
+    "mean_cadence_s_per_fruit": 1.26,
+    "single_20tray_fill_time_s": 25.2,
+    "peak_contact_stress_mean_kpa": 31.4,
+    "peak_contact_stress_p99_kpa": 40.4,
+    "bruise_threshold_kpa": 45.0,
+    "bruise_count_in_1000": 0
+  },
+  "headland_station_organization": {
+    "step_1_dual_tray_roll_transfer_s": 6.5,
+    "step_2_loadcell_checkweigh_and_qr_s": 3.2,
+    "checkweigh_accuracy_g": "±2.0 g（自动核验 20果净重 ∈ [1.15, 2.25] kg 并绑定行段批次号）",
+    "step_3_auto_lid_and_strapping_seal_s": 8.4,
+    "step_4_empty_tray_magazine_dispense_s": 5.5,
+    "total_headland_turnaround_per_2_trays_s": 23.6
+  },
+  "equal_1000_fruit_benchmark": {
+    "basis": "同等产出 1,000 颗合格出站蜜柑（净重约 76.0 kg）",
+    "v1_3fruit_minibox": {
+      "packages_count": 334,
+      "cart_trips_required": 84,
+      "bruise_rate_pct": 2.9,
+      "rover_cumulative_wait_s": 645.0,
+      "energy_total_Wh": 264.0,
+      "specific_energy_Wh_per_100fruits": 26.4,
+      "specific_energy_Wh_per_kg": 3.47
+    },
+    "upgraded_20pocket_dual_tray": {
+      "packages_count": 50,
+      "cart_trips_required": 25,
+      "bruise_rate_pct": 0.0,
+      "rover_cumulative_wait_s": 96.0,
+      "energy_total_Wh": 118.5,
+      "specific_energy_Wh_per_100fruits": 11.85,
+      "specific_energy_Wh_per_kg": 1.56
+    }
+  }
+}

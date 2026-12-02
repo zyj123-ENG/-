@@ -1,0 +1,399 @@
+{
+  "stability_cases": [
+    {
+      "lift_mm": 0,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 0.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        207.6
+      ],
+      "downhill_lateral_margin_mm": 188.6,
+      "uphill_wheel_load_share_pct": 38.7,
+      "critical_cross_tip_angle_deg": 42.3,
+      "upslope_rear_margin_mm": 207.1,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 5.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        207.6
+      ],
+      "downhill_lateral_margin_mm": 170.4,
+      "uphill_wheel_load_share_pct": 35.0,
+      "critical_cross_tip_angle_deg": 42.3,
+      "upslope_rear_margin_mm": 188.4,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 10.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        207.6
+      ],
+      "downhill_lateral_margin_mm": 152.0,
+      "uphill_wheel_load_share_pct": 31.2,
+      "critical_cross_tip_angle_deg": 42.3,
+      "upslope_rear_margin_mm": 169.4,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 15.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        207.6
+      ],
+      "downhill_lateral_margin_mm": 132.9,
+      "uphill_wheel_load_share_pct": 27.3,
+      "critical_cross_tip_angle_deg": 42.3,
+      "upslope_rear_margin_mm": 149.8,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 0.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        220.3
+      ],
+      "downhill_lateral_margin_mm": 203.3,
+      "uphill_wheel_load_share_pct": 41.7,
+      "critical_cross_tip_angle_deg": 42.7,
+      "upslope_rear_margin_mm": 135.0,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 5.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        220.3
+      ],
+      "downhill_lateral_margin_mm": 184.0,
+      "uphill_wheel_load_share_pct": 37.8,
+      "critical_cross_tip_angle_deg": 42.7,
+      "upslope_rear_margin_mm": 115.4,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 10.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        220.3
+      ],
+      "downhill_lateral_margin_mm": 164.4,
+      "uphill_wheel_load_share_pct": 33.8,
+      "critical_cross_tip_angle_deg": 42.7,
+      "upslope_rear_margin_mm": 95.4,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 0,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 15.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        220.3
+      ],
+      "downhill_lateral_margin_mm": 144.3,
+      "uphill_wheel_load_share_pct": 29.6,
+      "critical_cross_tip_angle_deg": 42.7,
+      "upslope_rear_margin_mm": 74.8,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 0.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        249.0
+      ],
+      "downhill_lateral_margin_mm": 188.6,
+      "uphill_wheel_load_share_pct": 38.7,
+      "critical_cross_tip_angle_deg": 37.1,
+      "upslope_rear_margin_mm": 207.1,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 5.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        249.0
+      ],
+      "downhill_lateral_margin_mm": 166.8,
+      "uphill_wheel_load_share_pct": 34.2,
+      "critical_cross_tip_angle_deg": 37.1,
+      "upslope_rear_margin_mm": 184.7,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 10.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        249.0
+      ],
+      "downhill_lateral_margin_mm": 144.7,
+      "uphill_wheel_load_share_pct": 29.7,
+      "critical_cross_tip_angle_deg": 37.1,
+      "upslope_rear_margin_mm": 162.1,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 15.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        249.0
+      ],
+      "downhill_lateral_margin_mm": 121.8,
+      "uphill_wheel_load_share_pct": 25.0,
+      "critical_cross_tip_angle_deg": 37.1,
+      "upslope_rear_margin_mm": 138.7,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 0.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        250.6
+      ],
+      "downhill_lateral_margin_mm": 203.3,
+      "uphill_wheel_load_share_pct": 41.7,
+      "critical_cross_tip_angle_deg": 39.0,
+      "upslope_rear_margin_mm": 135.0,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 5.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        250.6
+      ],
+      "downhill_lateral_margin_mm": 181.3,
+      "uphill_wheel_load_share_pct": 37.2,
+      "critical_cross_tip_angle_deg": 39.0,
+      "upslope_rear_margin_mm": 112.7,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 10.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        250.6
+      ],
+      "downhill_lateral_margin_mm": 159.1,
+      "uphill_wheel_load_share_pct": 32.7,
+      "critical_cross_tip_angle_deg": 39.0,
+      "upslope_rear_margin_mm": 90.0,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 200,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 15.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        250.6
+      ],
+      "downhill_lateral_margin_mm": 136.1,
+      "uphill_wheel_load_share_pct": 28.0,
+      "critical_cross_tip_angle_deg": 39.0,
+      "upslope_rear_margin_mm": 66.6,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 0.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        269.8
+      ],
+      "downhill_lateral_margin_mm": 188.6,
+      "uphill_wheel_load_share_pct": 38.7,
+      "critical_cross_tip_angle_deg": 35.0,
+      "upslope_rear_margin_mm": 207.1,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 5.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        269.8
+      ],
+      "downhill_lateral_margin_mm": 165.0,
+      "uphill_wheel_load_share_pct": 33.9,
+      "critical_cross_tip_angle_deg": 35.0,
+      "upslope_rear_margin_mm": 182.9,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 10.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        269.8
+      ],
+      "downhill_lateral_margin_mm": 141.0,
+      "uphill_wheel_load_share_pct": 29.0,
+      "critical_cross_tip_angle_deg": 35.0,
+      "upslope_rear_margin_mm": 158.4,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "空仓(0kg)",
+      "slope_deg": 15.0,
+      "cog_xyz_mm": [
+        -21.3,
+        54.9,
+        269.8
+      ],
+      "downhill_lateral_margin_mm": 116.3,
+      "uphill_wheel_load_share_pct": 23.9,
+      "critical_cross_tip_angle_deg": 35.0,
+      "upslope_rear_margin_mm": 133.1,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 0.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        265.8
+      ],
+      "downhill_lateral_margin_mm": 203.3,
+      "uphill_wheel_load_share_pct": 41.7,
+      "critical_cross_tip_angle_deg": 37.4,
+      "upslope_rear_margin_mm": 135.0,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 5.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        265.8
+      ],
+      "downhill_lateral_margin_mm": 180.0,
+      "uphill_wheel_load_share_pct": 37.0,
+      "critical_cross_tip_angle_deg": 37.4,
+      "upslope_rear_margin_mm": 111.4,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 10.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        265.8
+      ],
+      "downhill_lateral_margin_mm": 156.4,
+      "uphill_wheel_load_share_pct": 32.1,
+      "critical_cross_tip_angle_deg": 37.4,
+      "upslope_rear_margin_mm": 87.3,
+      "safe_status": "安全(裕度充足)"
+    },
+    {
+      "lift_mm": 300,
+      "bin_state": "满仓(12kg)",
+      "slope_deg": 15.0,
+      "cog_xyz_mm": [
+        60.8,
+        40.2,
+        265.8
+      ],
+      "downhill_lateral_margin_mm": 132.1,
+      "uphill_wheel_load_share_pct": 27.1,
+      "critical_cross_tip_angle_deg": 37.4,
+      "upslope_rear_margin_mm": 62.6,
+      "safe_status": "安全(裕度充足)"
+    }
+  ],
+  "active_vs_locked": {
+    "phase_1_rough_traverse": {
+      "active_suspension": {
+        "max_wheel_ground_gap_mm": 0.0,
+        "body_roll_peak_deg": 3.2,
+        "body_pitch_peak_deg": 3.44,
+        "traction_continuity": "6轮100%贴地驱动，无打滑空转"
+      },
+      "locked_suspension": {
+        "max_wheel_ground_gap_mm": 108.66,
+        "body_roll_peak_deg": 5.18,
+        "body_pitch_peak_deg": 6.42,
+        "traction_continuity": "对角车轮最大悬空108.7mm，驱动轮失附着打滑"
+      }
+    },
+    "phase_2_stationary_picking_at_300mm_lift": {
+      "active_unlocked_bushing_k42Nm": {
+        "body_pitch_roll_sway_deg": 0.54,
+        "tcp_tip_oscillation_p2p_mm": 9.8,
+        "impact_on_picking": "对39mm小果易擦碰邻枝，视觉伺服收敛慢"
+      },
+      "parked_electromagnetic_pin_locked": {
+        "body_pitch_roll_sway_deg": 0.05,
+        "tcp_tip_oscillation_p2p_mm": 0.85,
+        "impact_on_picking": "末端抖动压低91%，满足精准脉冲吹叶与折扭断柄"
+      }
+    },
+    "design_basis_and_hardware_sizing": {
+      "recommended_sequence": "行进态(升降0mm + 悬架解锁自适应越障) -> 驻停态(电磁插销锁止O轴摇臂 + 按果高升起0/200/300mm) -> 采摘入仓 -> 升降回落0mm -> 解锁悬架续行",
+      "guide_rail_sizing": "4根20×20铝方管立柱内侧对称布置双副 MGN15H 直线导轨(轨距220mm，单滑块额定静载9.11kN、静力矩52.9N·m，承受0.6m满伸臂+1.5倍动载弯矩28.5N·m的安全系数 S = 7.4)",
+      "actuator_sizing": "中央立式 T10×2 自锁梯形丝杠电推杆(额定推力800N，断电机械自锁，行程300mm，升降速度50mm/s，单次抬升耗时6s)",
+      "cable_routing": "左后立柱(X=+78mm, Y=-108mm)布置 15×20mm 迷你工程拖链(弯曲半径R28mm，活动余量410mm)，容纳24V动力线、CAN1双绞屏蔽线及腕部相机高柔Type-C线，全行程300mm零拉扯",
+      "low_obstacle_clearance": "收拢行进态整机最高点(肘部J3护罩)离地仅 612 mm，低于苏州自然开心形蜜柑裙枝下垂高度(700~850 mm)，行进净空余量 > 88 mm"
+    }
+  }
+}
