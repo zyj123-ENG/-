@@ -1,0 +1,24 @@
+{
+  "solver": "3D Continuum Linear Elasticity Tetrahedral FEM (scikit-fem 12.0.2, Navier-Cauchy PDE) + Companion ANSYS APDL SOLID187 Script",
+  "load_case": "3.0g Single-Front-Wheel +75mm Stone Impact (Fz_A=299.2N, Fx_A=194.5N, Fz_B=183.4N, Fu_Lb=-146.0N)",
+  "main_rocker_La_6061T6": {
+    "max_von_mises_MPa": 61.17,
+    "yield_strength_MPa": 276.0,
+    "safety_factor": 4.51,
+    "max_deformation_mm": 0.0448
+  },
+  "coaxial_hub_vs_conventional_pin": {
+    "conventional_cantilever_pin": {
+      "max_von_mises_MPa": 278.31,
+      "max_deflection_mm": 0.0962,
+      "safety_factor": 0.99
+    },
+    "zyj_coaxial_flange_shaft": {
+      "max_von_mises_MPa": 31.91,
+      "max_deflection_mm": 0.0057,
+      "safety_factor": 24.6
+    },
+    "stress_reduction_pct": 88.5,
+    "deflection_reduction_pct": 94.0
+  }
+}

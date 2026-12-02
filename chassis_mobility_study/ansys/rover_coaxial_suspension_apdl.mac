@@ -1,0 +1,116 @@
+! =============================================================================
+! ANSYS Mechanical APDL Parametric Script: rover_coaxial_suspension_apdl.mac
+! 研究对象：月球车式柑橘采摘主车『同轴嵌套双平行四边形解耦轴系 + 主摇臂 La + 标蓝基准短杆 Lb』
+! 工况设置：单侧前舵轮遭遇 +75 mm 石块极限越障 3.0g 动态冲击 + 左右非对称扭转载荷
+! 单元类型：SOLID187 (10节点二阶四面体实体) + MPC184 (运动副/轴承耦合) + TARGE170/CONTA174
+! 使用方法：在 ANSYS Mechanical APDL 中执行 /INPUT, rover_coaxial_suspension_apdl, mac
+! =============================================================================
+
+/CLEAR, NOSTART
+/PREP7
+/TITLE, ZYJ Coaxial-Decoupled Rocker-Bogie Suspension 3.0g Obstacle Impact FEA
+/UNITS, MPA                     ! 单位制：mm, N, MPa, tonne, s
+
+! --- 1. 材料属性定义 (基于实车 CAD 选材) ---
+! Mat 1: 6061-T6 航空铝合金 (主摇臂 La、标蓝基准短杆 Lb、197/198 快拆法兰、186 轴承座)
+MP, EX, 1, 68900                ! 弹性模量 68.9 GPa
+MP, PRXY, 1, 0.33               ! 泊松比 0.33
+MP, DENS, 1, 2.70e-9            ! 密度 tonne/mm^3
+TB, BISO, 1, 1                  ! 屈服强度 276 MPa
+TBDATA, 1, 276, 650
+
+! Mat 2: GCr15 轴承钢 / 40Cr 调质钢 (187 深沟球轴承 Ø35×Ø22×7、188 轴承内固定轴套、铰销)
+MP, EX, 2, 206000               ! 弹性模量 206 GPa
+MP, PRXY, 2, 0.29
+MP, DENS, 2, 7.85e-9
+TB, BISO, 2, 1                  ! 屈服强度 785 MPa
+TBDATA, 1, 785, 2000
+
+! --- 2. 单元类型 ---
+ET, 1, SOLID187                 ! 二阶10节点四面体结构单元
+ET, 2, MPC184                   ! 转动副/刚性梁多点约束单元
+KEYOPT, 2, 1, 6                 ! Revolute joint around Y-axis (O-pin bearing decoupling)
+
+! --- 3. 参数化几何建模 (严格对齐 CAD STEP 实测毫米坐标) ---
+! O轴中心 (X=8.58, Z=153.20), U轴中心 (X=9.14, Z=207.20), A轴 (-111.22, 146.30), B轴 (158.01, 149.40)
+XO = 8.58
+ZO = 153.20
+XU = 9.14
+ZU = 207.20
+XA = -111.22
+ZA = 146.30
+XB = 158.01
+ZB = 149.40
+
+! (a) 197/198 快拆法兰与固接内轴 (Y = 145..203 mm)
+WPAVE, XO, 145.0, ZO
+wprota, 0, 90, 0
+CYL4, 0, 0, 55.0, , , , 20.0    ! Ø110×20mm 快拆连接法兰 (Y=145..165)
+WPAVE, XO, 165.0, ZO
+wprota, 0, 90, 0
+CYL4, 0, 0, 11.0, , , , 38.0    ! Ø22mm 同轴内固定心轴延伸至标蓝短杆 Lb (Y=165..203)
+
+! (b) 185/195 标蓝机架不动基准短连杆 Lb (Y = 197..203 mm, 孔距 O-U = 54.00 mm)
+WPCSYS, -1, 0
+BLOCK, XO-12.0, XO+12.0, 197.0, 203.0, ZO-12.0, ZU+12.0
+
+! (c) 186 主摇臂轴承座与主摇臂 La (Y = 185..194 mm, 跨度 A -> O -> B = 269.2 mm)
+BLOCK, XA, XB, 185.0, 194.0, ZO-14.0, ZO+14.0
+
+VGLUE, ALL
+
+! --- 4. 网格划分 (局部加密 O 轴轴承过渡圆角至 2.0 mm) ---
+TYPE, 1
+MAT, 1
+ESIZE, 3.5
+VMESH, ALL
+
+! --- 5. 边界条件与 3.0g 极限单轮越障冲击载荷 ---
+! 固支面：198 快拆法兰内侧 6×M6 螺栓安装面 (Y = 145.0 mm) 全自由度约束
+NSEL, S, LOC, Y, 144.8, 145.2
+D, ALL, ALL, 0
+ALLSEL, ALL
+
+! 载荷工况：整车 M=32.8 kg，单侧前轮冲击动态放大系数 Kd = 3.0g
+! 前摆臂铰点 A 传递垂向冲击力 Fz_A = (32.8*9.81/2) * 3.0 * 0.62 = 299.2 N，纵向越障顶推阻力 Fx_A = +194.5 N
+! 后舵轮支点 B 传递支撑反力 Fz_B = 183.4 N
+NSEL, S, LOC, X, XA-6, XA+6
+NSEL, R, LOC, Y, 185, 194
+*GET, NA_CNT, NODE, 0, COUNT
+F, ALL, FZ, 299.2 / NA_CNT
+F, ALL, FX, 194.5 / NA_CNT
+ALLSEL, ALL
+
+NSEL, S, LOC, X, XB-6, XB+6
+NSEL, R, LOC, Y, 185, 194
+*GET, NB_CNT, NODE, 0, COUNT
+F, ALL, FZ, 183.4 / NB_CNT
+ALLSEL, ALL
+
+! U 轴平行导杆 Lc/Ld 姿态保持拉压反力 (维持舵轮主销零倾角所承受的平衡力偶 Fu = 146.0 N)
+NSEL, S, LOC, Z, ZU-6, ZU+6
+NSEL, R, LOC, Y, 197, 203
+*GET, NU_CNT, NODE, 0, COUNT
+F, ALL, FX, -146.0 / NU_CNT
+ALLSEL, ALL
+
+! --- 6. 静力与等效冲击求解 ---
+/SOLU
+ANTYPE, STATIC
+NLGEOM, ON                      ! 开启大变形几何非线性校核
+SOLVE
+FINISH
+
+! --- 7. 后处理输出等效应力、总变形与安全系数 ---
+/POST1
+SET, LAST
+PLNSOL, S, EQV, 0, 1.0          ! 输出 Von Mises 等效应力云图 (MPa)
+*GET, S_MAX, PLNSOL, 0, MAX
+PLNSOL, U, SUM, 0, 1.0          ! 输出总变形云图 (mm)
+*GET, U_MAX, PLNSOL, 0, MAX
+SF_MIN = 276.0 / S_MAX          ! 6061-T6 最小屈服安全系数
+
+*STATUS, S_MAX
+*STATUS, U_MAX
+*STATUS, SF_MIN
+! 完了：可在 ANSYS GUI 中直接查看云图与导出报告

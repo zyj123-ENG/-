@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Clearpath Husky A200",
+    "category": "四轮刚性差速 (4WD Skid)",
+    "dims_lwh_mm": [
+      990,
+      670,
+      390
+    ],
+    "wheel_d_or_track_mm": 330,
+    "ground_clearance_mm": 130,
+    "max_step_mm": 110,
+    "step_to_diameter_ratio": 0.33,
+    "crab_steering": false,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "刚性无悬架，斜跨果园排水沟时对角轮悬空失驱；差速滑移转向剧烈刨伤果园生草与浅层须根"
+  },
+  {
+    "name": "AgileX Scout Mini",
+    "category": "四轮摆臂差速 (4WD Rocker-Spring)",
+    "dims_lwh_mm": [
+      612,
+      580,
+      245
+    ],
+    "wheel_d_or_track_mm": 175,
+    "ground_clearance_mm": 115,
+    "max_step_mm": 70,
+    "step_to_diameter_ratio": 0.4,
+    "crab_steering": false,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "垂直越障仅70mm(0.40D)，无横向蟹行能力，差速原地转向阻力矩大且易卡湿泥"
+  },
+  {
+    "name": "AgileX Bunker Mini",
+    "category": "双侧橡胶履带 (Tracked Skid)",
+    "dims_lwh_mm": [
+      686,
+      597,
+      305
+    ],
+    "wheel_d_or_track_mm": 160,
+    "ground_clearance_mm": 72,
+    "max_step_mm": 118,
+    "step_to_diameter_ratio": 0.74,
+    "crab_steering": false,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "满载爬坡掉至10°；翻越硬石垄顶发生刚性『跷跷板拍击』震荡机械臂；无法横向蟹行微调果距；差速转向推土伤根"
+  },
+  {
+    "name": "AgileX Ranger Mini 3.0",
+    "category": "四轮独立转向弹簧悬架 (4WS+Spring)",
+    "dims_lwh_mm": [
+      738,
+      500,
+      348
+    ],
+    "wheel_d_or_track_mm": 210,
+    "ground_clearance_mm": 105,
+    "max_step_mm": 75,
+    "step_to_diameter_ratio": 0.36,
+    "crab_steering": true,
+    "zero_scrub_turn": true,
+    "orchard_pain_point": "独立弹簧行程短(±25mm)，垂直越障仅75mm(0.36D)；过深55mm斜沟仍出现单轮卸载悬空；高伸臂时弹簧偏载侧倾"
+  },
+  {
+    "name": "极飞 XAG R150 农用无人车",
+    "category": "大型农用四驱差速 (Heavy 4WD)",
+    "dims_lwh_mm": [
+      1695,
+      1205,
+      1205
+    ],
+    "wheel_d_or_track_mm": 580,
+    "ground_clearance_mm": 260,
+    "max_step_mm": 200,
+    "step_to_diameter_ratio": 0.34,
+    "crab_steering": false,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "车宽1.21m、整备重>200kg，无法进入窄冠净宽(0.8~1.1m)密植柑橘园，压实土壤严重"
+  },
+  {
+    "name": "Burro 标准果园运输车",
+    "category": "四驱刚性果园伴随车 (4WD Utility)",
+    "dims_lwh_mm": [
+      1380,
+      690,
+      730
+    ],
+    "wheel_d_or_track_mm": 380,
+    "ground_clearance_mm": 165,
+    "max_step_mm": 125,
+    "step_to_diameter_ratio": 0.33,
+    "crab_steering": false,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "专为田间拖斗运输设计，刚性车桥在凸起树根上俯仰冲击大，不支持六轴精采所需的零半径蟹行"
+  },
+  {
+    "name": "Naïo Oz 田间除草机器人",
+    "category": "窄体四驱刚性轮式 (4WD Rigid)",
+    "dims_lwh_mm": [
+      1300,
+      470,
+      830
+    ],
+    "wheel_d_or_track_mm": 320,
+    "ground_clearance_mm": 95,
+    "max_step_mm": 85,
+    "step_to_diameter_ratio": 0.27,
+    "crab_steering": false,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "面向平整菜畦，窄轮距刚性车体在5°~15°丘陵果园横坡与车辙中极易侧倾失稳"
+  },
+  {
+    "name": "通用四轮麦克纳姆全向平台",
+    "category": "四轮麦轮刚性 (4W Mecanum)",
+    "dims_lwh_mm": [
+      600,
+      520,
+      220
+    ],
+    "wheel_d_or_track_mm": 152,
+    "ground_clearance_mm": 62,
+    "max_step_mm": 28,
+    "step_to_diameter_ratio": 0.18,
+    "crab_steering": true,
+    "zero_scrub_turn": true,
+    "orchard_pain_point": "斜置小辊子极易卷入泥沙落叶卡死；越障<30mm；任一轮悬空即导致全向运动学矩阵奇异失效"
+  },
+  {
+    "name": "NASA Rocky-7 / 传统摇臂月球车",
+    "category": "传统单铰摇臂-转向架 (Classic RB)",
+    "dims_lwh_mm": [
+      610,
+      490,
+      260
+    ],
+    "wheel_d_or_track_mm": 130,
+    "ground_clearance_mm": 125,
+    "max_step_mm": 185,
+    "step_to_diameter_ratio": 1.42,
+    "crab_steering": true,
+    "zero_scrub_turn": false,
+    "orchard_pain_point": "转向电机固连于摆臂：越障摆角25°时转向主销同步倾侧25°产生严重轮胎啃地刮擦(Scrub)；轴系嵌套不可整侧快拆"
+  },
+  {
+    "name": "本项目：同轴双平行四边形解耦月球车",
+    "category": "同轴解耦双平行四边形+4WS全向六轮",
+    "dims_lwh_mm": [
+      590,
+      590,
+      300
+    ],
+    "wheel_d_or_track_mm": 110,
+    "ground_clearance_mm": 98,
+    "max_step_mm": 178,
+    "step_to_diameter_ratio": 1.62,
+    "crab_steering": true,
+    "zero_scrub_turn": true,
+    "orchard_pain_point": "兼顾 1.62D 越障、6轮100%贴地、越障全程转向主销零倾角(2.1e-6°)、零滑移蟹行/自转及单法兰整侧快拆维护"
+  }
+]

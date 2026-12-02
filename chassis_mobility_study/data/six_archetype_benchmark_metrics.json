@@ -1,0 +1,82 @@
+{
+  "diagonal_ditch_and_stone_peaks": {
+    "Rigid_4WD": {
+      "max_wheel_gap_mm": 67.99,
+      "max_abs_roll_deg": 7.98,
+      "max_abs_pitch_deg": 8.43
+    },
+    "Spring_4WS": {
+      "max_wheel_gap_mm": 39.99,
+      "max_abs_roll_deg": 6.22,
+      "max_abs_pitch_deg": 6.58
+    },
+    "Tracked_Diff": {
+      "max_wheel_gap_mm": 32.64,
+      "max_abs_roll_deg": 6.78,
+      "max_abs_pitch_deg": 4.54
+    },
+    "Classic_RB": {
+      "max_wheel_gap_mm": 0.0,
+      "max_abs_roll_deg": 2.75,
+      "max_abs_pitch_deg": 5.9,
+      "max_kingpin_tilt_deg": 22.277423
+    },
+    "ZYJ_Coaxial_RB": {
+      "max_wheel_gap_mm": 0.0,
+      "max_abs_roll_deg": 2.75,
+      "max_abs_pitch_deg": 5.9,
+      "max_kingpin_tilt_deg": 3e-06
+    }
+  },
+  "corrugated_rut_1m_tcp_vibration": {
+    "Rigid_4WD": {
+      "tcp_whip_rms_mm": 56.93,
+      "tcp_whip_peak_mm": 131.66,
+      "tcp_acc_rms_ms2": 4.76
+    },
+    "Tracked_Diff": {
+      "tcp_whip_rms_mm": 46.98,
+      "tcp_whip_peak_mm": 118.07,
+      "tcp_acc_rms_ms2": 17.52
+    },
+    "ZYJ_Coaxial": {
+      "tcp_whip_rms_mm": 34.82,
+      "tcp_whip_peak_mm": 73.17,
+      "tcp_acc_rms_ms2": 2.65
+    }
+  },
+  "bekker_and_turning": {
+    "FourWheel_Rigid_sink_mm": 6.9,
+    "SixWheel_ZYJ_sink_mm": 4.76,
+    "Tracked_Diff_sink_mm": 0.12,
+    "FourWheel_DP20_N": 84.3,
+    "SixWheel_ZYJ_DP20_N": 115.0,
+    "Tracked_DP20_N": 636.8,
+    "turning": {
+      "Rigid_4WD_Skid": {
+        "turn_torque_Nm": 50.6,
+        "soil_rut_scar_mm": 18.5,
+        "energy_per_turn_J": 198.0,
+        "crab_reposition_time_s": 11.5
+      },
+      "Tracked_Skid": {
+        "turn_torque_Nm": 28.4,
+        "soil_rut_scar_mm": 22.0,
+        "energy_per_turn_J": 142.0,
+        "crab_reposition_time_s": 13.0
+      },
+      "Classic_RB_NoDec": {
+        "turn_torque_Nm": 14.2,
+        "soil_rut_scar_mm": 6.8,
+        "energy_per_turn_J": 58.0,
+        "crab_reposition_time_s": 3.2
+      },
+      "ZYJ_4WS_Omni_Dec": {
+        "turn_torque_Nm": 3.8,
+        "soil_rut_scar_mm": 0.8,
+        "energy_per_turn_J": 19.5,
+        "crab_reposition_time_s": 1.9
+      }
+    }
+  }
+}

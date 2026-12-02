@@ -1,0 +1,39 @@
+function adams_cfg = rover_adams_simscape_export()
+% ROVER_ADAMS_SIMSCAPE_EXPORT
+% 导出可用于 MATLAB Simscape Multibody 或 MSC ADAMS/View 建模的完整多体动力学硬点、质量惯量与运动副矩阵
+% 严格对齐 SolidWorks STEP 实测坐标 (单位: mm, kg, kg*mm^2)
+
+adams_cfg.units = struct('length','mm', 'mass','kg', 'force','N', 'time','s');
+
+% 1. 单侧 11 构件双平行四边形硬点表 (Hardpoints in Chassis Reference Frame)
+adams_cfg.hardpoints_near_mm = struct( ...
+    'O',  [   8.584, -190.500, 153.200], ... % 同轴主轴承中心 (Revolute Joint: Chassis <-> La)
+    'U',  [   9.143, -190.000, 207.197], ... % 标蓝固定短杆 Lb 上铰点 (Fixed to Chassis!)
+    'A',  [-111.218, -190.500, 146.301], ... % 前双轮转向架 Lh 铰点 (Revolute: La <-> Lh/Li)
+    'AU', [-110.659, -190.000, 200.299], ... % 前内环上铰点 (Revolute: Lc <-> Li)
+    'AX', [-151.412, -212.000, 209.621], ... % 前外环转换铰点 (Revolute: Li <-> Lj)
+    'LT', [-279.284, -218.000, 113.451], ... % 前舵轮承载板 Lk 上铰点
+    'LB', [-239.089, -218.000,  50.131], ... % 前舵轮承载板 Lk 下铰点
+    'B',  [ 158.007, -190.500, 149.399], ... % 后内环下铰点 (Revolute: La <-> Le)
+    'BU', [ 158.566, -190.000, 203.396], ... % 后内环上铰点 (Revolute: Ld <-> Le)
+    'BX', [ 199.379, -212.000, 192.854], ... % 后外环转换铰点 (Revolute: Le <-> Lf)
+    'RT', [ 264.357, -218.000,  88.802], ... % 后舵轮承载板 Lg 上铰点
+    'RB', [ 222.985, -218.000,  45.347]);    % 后舵轮承载板 Lg 下铰点
+
+% 2. 轮-地三维接触刚度与阻尼参数 (ADAMS IMPACT 函数 / Simscape Spatial Contact Force)
+adams_cfg.tire_ground_contact = struct( ...
+    'stiffness_N_per_mm', 145.0, ...
+    'exponent', 1.5, ...
+    'damping_max_Ns_per_mm', 0.42, ...
+    'penetration_dmax_mm', 0.5, ...
+    'mu_static', 0.72, ...
+    'mu_dynamic', 0.62, ...
+    'stiction_vel_mm_s', 5.0, ...
+    'friction_vel_mm_s', 25.0);
+
+% 3. 同轴聚氨酯扭簧衬套与驻停电磁锁参数
+adams_cfg.coaxial_bushing_O = struct( ...
+    'torsional_stiffness_Nmm_per_rad', 42000.0, ...
+    'torsional_damping_Nmm_s_per_rad', 1850.0, ...
+    'parking_brake_hold_torque_Nmm', 95000.0);
+end

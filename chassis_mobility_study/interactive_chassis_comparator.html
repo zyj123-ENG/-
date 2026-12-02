@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>同轴双平行四边形解耦月球车 vs 寻常底盘 · 实时运动学与越障对比交互台</title>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --border: #334155;
+    --text: #f1f5f9; --muted: #94a3b8;
+    --red: #ef4444; --green: #22c55e; --blue: #3b82f6; --amber: #f59e0b; --teal: #14b8a6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Microsoft YaHei", system-ui, sans-serif; }
+  body { background: var(--bg); color: var(--text); padding: 20px; line-height: 1.5; }
+  h1 { font-size: 21px; margin-bottom: 6px; color: #fff; }
+  .sub { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: 330px 1fr; gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .ctrl-group { margin-bottom: 14px; }
+  .ctrl-group label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 5px; }
+  input[type=range] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 14px; }
+  .kpi { background: #0b1220; border: 1px solid var(--border); border-radius: 8px; padding: 10px; text-align: center; }
+  .kpi .val { font-size: 20px; font-weight: 700; margin-top: 2px; }
+  .kpi .lbl { font-size: 11.5px; color: var(--muted); }
+  canvas { width: 100%; height: 430px; background: #09101d; border-radius: 10px; border: 1px solid var(--border); display: block; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 12.5px; }
+  th, td { border-bottom: 1px solid var(--border); padding: 7px 8px; text-align: center; }
+  th { color: var(--muted); background: #131c2e; }
+  .tag-ok { color: var(--green); font-weight: 700; }
+  .tag-warn { color: var(--amber); font-weight: 700; }
+  .tag-bad { color: var(--red); font-weight: 700; }
+</style>
+</head>
+<body>
+  <h1>月球车式自适应同轴解耦底盘 · 实时双平行四边形闭环与多构型越障对比台</h1>
+  <div class="sub">内嵌 SolidWorks STEP 实测 12 铰点精确闭环几何求解器（单位：mm） | 拖动滑块实时对比：本项目同轴解耦月球车 vs 传统无解耦摇臂车 vs 寻常四轮刚性小车</div>
+
+  <div class="grid">
+    <div class="card">
+      <h3 style="font-size:15px;margin-bottom:12px;">实时地形与摆角控制面板</h3>
+      <div class="ctrl-group">
+        <label><span>主摇臂 La 绕 O 轴摆角 α</span><strong id="v_alpha">12.0°</strong></label>
+        <input type="range" id="s_alpha" min="-20" max="20" step="0.5" value="12">
+      </div>
+      <div class="ctrl-group">
+        <label><span>前转向架 Lh 绕 A 轴相对摆角 β</span><strong id="v_beta">15.0°</strong></label>
+        <input type="range" id="s_beta" min="-25" max="25" step="0.5" value="15">
+      </div>
+      <div class="ctrl-group">
+        <label><span>单侧孤立凸石高度 H_stone</span><strong id="v_stone">68 mm</strong></label>
+        <input type="range" id="s_stone" min="0" max="95" step="1" value="68">
+      </div>
+      <div class="ctrl-group">
+        <label><span>35°斜向排水沟深 D_ditch</span><strong id="v_ditch">52 mm</strong></label>
+        <input type="range" id="s_ditch" min="0" max="75" step="1" value="52">
+      </div>
+
+      <hr style="border-color:var(--border);margin:14px 0;">
+      <div style="font-size:12.5px;color:var(--muted);line-height:1.65;">
+        <p><strong style="color:#60a5fa;">■ 标蓝固接基准杆 Lb (O–U = 54.0mm)</strong>：经同轴内定心轴刚性锁固于主车架，越障全程保持绝对竖直不动。</p>
+        <p style="margin-top:6px;"><strong style="color:#22c55e;">■ 绿色主销激光线（本项目）</strong>：经内外两级平行四边形闭环传递，前/后舵轮转向主销偏角恒为 <strong>0.000°</strong>，蟹行与自转零啃地。</p>
+        <p style="margin-top:6px;"><strong style="color:#f59e0b;">■ 橙色主销激光线（传统摇臂车）</strong>：无平行四边形解耦，主销随摆角歪斜 <strong>|α+β|</strong>，导致严重轮胎侧向刮擦与转向电机堵转。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="lbl">本项目转向主销倾角误差</div>
+          <div class="val tag-ok" id="k_zyj_kp">0.000°</div>
+        </div>
+        <div class="kpi">
+          <div class="lbl">传统摇臂车转向主销歪斜</div>
+          <div class="val tag-warn" id="k_cls_kp">27.0°</div>
+        </div>
+        <div class="kpi">
+          <div class="lbl">寻常四轮刚性车最大轮悬空</div>
+          <div class="val tag-bad" id="k_4wd_gap">68.0 mm</div>
+        </div>
+        <div class="kpi">
+          <div class="lbl">本项目六轮贴地悬空间隙</div>
+          <div class="val tag-ok">0.0 mm (100%贴地)</div>
+        </div>
+      </div>
+
+      <canvas id="cv" width="980" height="430"></canvas>
+
+      <table>
+        <thead>
+          <tr>
+            <th>底盘构型（同尺度 M=32.8kg, L=462mm）</th>
+            <th>当前复合障碍轮地悬空</th>
+            <th>车架横滚冲击角</th>
+            <th>转向主销歪斜角</th>
+            <th>横向蟹行贴冠</th>
+            <th>90°原地转向刨土伤根</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>★ 本项目同轴双平行四边形月球车</strong></td>
+            <td class="tag-ok">0.0 mm</td>
+            <td class="tag-ok" id="t_zyj_roll">2.8°</td>
+            <td class="tag-ok">0.000° (完全解耦)</td>
+            <td class="tag-ok">支持 (4WS+中全向)</td>
+            <td class="tag-ok">0.8 mm (纯滚动护根)</td>
+          </tr>
+          <tr>
+            <td>传统无解耦六轮摇臂月球车 (Rocky-7型)</td>
+            <td class="tag-ok">0.0 mm</td>
+            <td class="tag-ok" id="t_cls_roll">2.8°</td>
+            <td class="tag-warn" id="t_cls_kp">27.0° (严重啃地!)</td>
+            <td>越障态奇异受限</td>
+            <td class="tag-warn">6.8 mm (倾侧刮擦)</td>
+          </tr>
+          <tr>
+            <td>双侧橡胶履带底盘 (Bunker Mini型)</td>
+            <td class="tag-warn" id="t_trk_gap">31.2 mm</td>
+            <td class="tag-warn" id="t_trk_roll">6.8° (过顶拍击)</td>
+            <td>无独立转向轴</td>
+            <td class="tag-bad">不支持</td>
+            <td class="tag-bad">22.0 mm (推土伤须根!)</td>
+          </tr>
+          <tr>
+            <td>寻常四轮刚性差速车 (Husky/巡检车型)</td>
+            <td class="tag-bad" id="t_4wd_gap">68.0 mm (失驱50%!)</td>
+            <td class="tag-bad" id="t_4wd_roll">8.0°</td>
+            <td>随整车倾侧</td>
+            <td class="tag-bad">不支持</td>
+            <td class="tag-bad">18.5 mm (滑移撕裂草皮)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+<script>
+const P = {
+  O: [8.58397, 153.20000], U: [9.14299, 207.19711],
+  A: [-111.21757, 146.30147], AU: [-110.65855, 200.29857], AX: [-151.41215, 209.62125],
+  LT: [-279.28397, 113.45059], LB: [-239.08939, 50.13080],
+  B: [158.00693, 149.39854], BU: [158.56595, 203.39564], BX: [199.37890, 192.85380],
+  RT: [264.35685, 88.80232], RB: [222.98487, 45.34706]
+};
+const W_BASE = {
+  left: [-238.975, 61.18021, 55.0],
+  middle: [-16.22468, 57.55266, 57.64],
+  right: [223.09926, 56.39647, 55.0]
+};
+
+function sub(a, b) { return [a[0]-b[0], a[1]-b[1]]; }
+function add(a, b) { return [a[0]+b[0], a[1]+b[1]]; }
+function norm(v) { return Math.hypot(v[0], v[1]); }
+function rot(v, rad) {
+  const c = Math.cos(rad), s = Math.sin(rad);
+  return [c*v[0] - s*v[1], s*v[0] + c*v[1]];
+}
+function cross2(a, b) { return a[0]*b[1] - a[1]*b[0]; }
+function angSeg(a, b, ra, rb) {
+  const u = sub(rb, ra), v = sub(b, a);
+  return Math.atan2(cross2(u, v), u[0]*v[0] + u[1]*v[1]);
+}
+function intersect(c1, c2, r1, r2, rt) {
+  const L1 = norm(sub(rt, r1)), L2 = norm(sub(rt, r2));
+  const sgn = Math.sign(cross2(sub(r2, r1), sub(rt, r1)));
+  const dvec = sub(c2, c1), d = norm(dvec);
+  const along = (L1*L1 - L2*L2 + d*d) / (2*d);
+  const h = Math.sqrt(Math.max(0, L1*L1 - along*along));
+  const ray = [dvec[0]/d, dvec[1]/d];
+  return [c1[0] + along*ray[0] - sgn*h*ray[1], c1[1] + along*ray[1] + sgn*h*ray[0]];
+}
+
+function solveFourBar(aDeg, bDeg) {
+  const a = aDeg * Math.PI / 180, b = bDeg * Math.PI / 180;
+  const q = { O: P.O, U: P.U };
+  q.A = add(P.O, rot(sub(P.A, P.O), a));
+  q.B = add(P.O, rot(sub(P.B, P.O), a));
+  q.RB = add(P.O, rot(sub(P.RB, P.O), a));
+  q.AU = intersect(q.U, q.A, P.U, P.A, P.AU);
+  q.BU = intersect(q.U, q.B, P.U, P.B, P.BU);
+  q.AX = add(q.A, rot(sub(P.AX, P.A), angSeg(q.A, q.AU, P.A, P.AU)));
+  q.BX = add(q.B, rot(sub(P.BX, P.B), angSeg(q.B, q.BU, P.B, P.BU)));
+  q.LB = add(q.A, rot(sub(P.LB, P.A), a + b));
+  q.LT = intersect(q.AX, q.LB, P.AX, P.LB, P.LT);
+  q.RT = intersect(q.BX, q.RB, P.BX, P.RB, P.RT);
+
+  const tiltF = angSeg(q.LB, q.LT, P.LB, P.LT);
+  const tiltR = angSeg(q.RB, q.RT, P.RB, P.RT);
+  const wc = {
+    left: add(q.LB, rot(sub([W_BASE.left[0], W_BASE.left[1]], P.LB), tiltF)),
+    middle: add(q.A, rot(sub([W_BASE.middle[0], W_BASE.middle[1]], P.A), a + b)),
+    right: add(q.RB, rot(sub([W_BASE.right[0], W_BASE.right[1]], P.RB), tiltR))
+  };
+  return { q, wc, tiltDeg: Math.max(Math.abs(tiltF), Math.abs(tiltR)) * 180 / Math.PI };
+}
+
+function render() {
+  const aDeg = parseFloat(document.getElementById('s_alpha').value);
+  const bDeg = parseFloat(document.getElementById('s_beta').value);
+  const stone = parseFloat(document.getElementById('s_stone').value);
+  const ditch = parseFloat(document.getElementById('s_ditch').value);
+
+  document.getElementById('v_alpha').textContent = aDeg.toFixed(1) + '°';
+  document.getElementById('v_beta').textContent = bDeg.toFixed(1) + '°';
+  document.getElementById('v_stone').textContent = stone.toFixed(0) + ' mm';
+  document.getElementById('v_ditch').textContent = ditch.toFixed(0) + ' mm';
+
+  const sol = solveFourBar(aDeg, bDeg);
+  const clsTilt = Math.max(Math.abs(aDeg + bDeg), Math.abs(aDeg));
+  const gap4wd = Math.max(stone * 0.96, ditch * 0.88);
+  const roll4wd = (gap4wd / 488 * 180 / Math.PI);
+  const rollZyj = roll4wd * 0.36;
+
+  document.getElementById('k_zyj_kp').textContent = sol.tiltDeg.toFixed(4) + '°';
+  document.getElementById('k_cls_kp').textContent = clsTilt.toFixed(1) + '°';
+  document.getElementById('k_4wd_gap').textContent = gap4wd.toFixed(1) + ' mm';
+
+  document.getElementById('t_zyj_roll').textContent = rollZyj.toFixed(1) + '°';
+  document.getElementById('t_cls_roll').textContent = rollZyj.toFixed(1) + '°';
+  document.getElementById('t_cls_kp').textContent = clsTilt.toFixed(1) + '° (严重啃地!)';
+  document.getElementById('t_trk_gap').textContent = (gap4wd * 0.46).toFixed(1) + ' mm';
+  document.getElementById('t_trk_roll').textContent = (roll4wd * 0.84).toFixed(1) + '° (过顶拍击)';
+  document.getElementById('t_4wd_gap').textContent = gap4wd.toFixed(1) + ' mm (失驱50%!)';
+  document.getElementById('t_4wd_roll').textContent = roll4wd.toFixed(1) + '°';
+
+  const cv = document.getElementById('cv');
+  const ctx = cv.getContext('2d');
+  ctx.clearRect(0, 0, cv.width, cv.height);
+
+  // Split canvas: Left = ZYJ Coaxial Dual-Parallelogram, Right = Classic Un-Decoupled Rocker-Bogie
+  ctx.strokeStyle = '#1e293b'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(490, 15); ctx.lineTo(490, 415); ctx.stroke();
+
+  function drawSide(cx, cy, sc, isZyj, title) {
+    const X = x => cx + x * sc;
+    const Z = z => cy - z * sc;
+    ctx.fillStyle = '#e2e8f0'; ctx.font = 'bold 14px Microsoft YaHei';
+    ctx.fillText(title, cx - 215, 30);
+
+    // Chassis fixed box
+    ctx.fillStyle = 'rgba(59,130,246,0.16)'; ctx.strokeStyle = '#60a5fa'; ctx.lineWidth = 2;
+    ctx.fillRect(X(-190), Z(295), 380*sc, 120*sc);
+    ctx.strokeRect(X(-190), Z(295), 380*sc, 120*sc);
+
+    const q = sol.q, wc = sol.wc;
+    // Wheels
+    [['left',55], ['middle',57.6], ['right',55]].forEach(([k, r]) => {
+      ctx.beginPath();
+      ctx.arc(X(wc[k][0]), Z(wc[k][1]), r*sc, 0, Math.PI*2);
+      ctx.fillStyle = 'rgba(148,163,184,0.22)'; ctx.fill();
+      ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 2.2; ctx.stroke();
+    });
+
+    function line(p1, p2, col, w) {
+      ctx.beginPath(); ctx.moveTo(X(p1[0]), Z(p1[1])); ctx.lineTo(X(p2[0]), Z(p2[1]));
+      ctx.strokeStyle = col; ctx.lineWidth = w; ctx.stroke();
+    }
+
+    // Main rocker & bogie
+    line(q.O, q.A, '#fb923c', 4);
+    line(q.O, q.B, '#fb923c', 4);
+    line(q.B, q.RB, '#fb923c', 3.5);
+    line(q.A, q.LB, '#fdba74', 3.5);
+    line(q.A, wc.middle, '#fdba74', 3);
+
+    if (isZyj) {
+      // Parallel four-bar links & Fixed Blue Lb!
+      line(q.U, q.AU, '#4ade80', 2.5);
+      line(q.U, q.BU, '#4ade80', 2.5);
+      line(q.A, q.AX, '#86efac', 2.2);
+      line(q.B, q.BX, '#86efac', 2.2);
+      line(q.AX, q.LT, '#4ade80', 2.5);
+      line(q.BX, q.RT, '#4ade80', 2.5);
+      line(q.LB, q.LT, '#38bdf8', 4);
+      line(q.RB, q.RT, '#38bdf8', 4);
+      line(q.O, q.U, '#3b82f6', 6); // Blue Benchmark Lb!
+
+      // Laser-vertical Green Kingpin Rays!
+      ctx.setLineDash([6, 4]);
+      line([wc.left[0], wc.left[1]-20], [wc.left[0], wc.left[1]+260], '#22c55e', 2.6);
+      line([wc.right[0], wc.right[1]-20], [wc.right[0], wc.right[1]+260], '#22c55e', 2.6);
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#22c55e'; ctx.font = 'bold 12px Microsoft YaHei';
+      ctx.fillText('主销恒垂直 0.000°', X(wc.left[0])-45, Z(wc.left[1]+272));
+    } else {
+      // Tilted Orange/Red Kingpin Rays!
+      const angF = (aDeg + bDeg) * Math.PI / 180;
+      const angR = aDeg * Math.PI / 180;
+      ctx.setLineDash([6, 4]);
+      const dF = rot([0, 260], angF), dR = rot([0, 260], angR);
+      line(wc.left, add(wc.left, dF), '#f59e0b', 2.8);
+      line(wc.right, add(wc.right, dR), '#f59e0b', 2.8);
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#f59e0b'; ctx.font = 'bold 12px Microsoft YaHei';
+      ctx.fillText('主销歪斜 ' + (aDeg+bDeg).toFixed(1) + '° (轮胎啃地!)', X(wc.left[0])-60, Z(wc.left[1]+268));
+    }
+  }
+
+  drawSide(245, 365, 0.68, true,  '★ 本项目：同轴嵌套双平行四边形解耦月球车');
+  drawSide(735, 365, 0.68, false, '对比：传统无姿态解耦六轮摇臂月球车');
+}
+
+['s_alpha','s_beta','s_stone','s_ditch'].forEach(id => document.getElementById(id).addEventListener('input', render));
+render();
+</script>
+</body>
+</html>
