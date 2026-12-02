@@ -1,0 +1,50 @@
+{
+  "fps": 24,
+  "total_frames": 300,
+  "duration_sec": 12.5,
+  "slam_mount_part": "35号 Climber-GC-02-01-存款装置支撑碳板 (-184.0, -109.0, 271.7) mm",
+  "slam_canopy_unobstructed_fov_pct": 85.8,
+  "apriltag_loop_closure_frame": 38,
+  "slam_pose_error_before_after_tag_mm": [
+    15.92,
+    3.86
+  ],
+  "coarse_slam_fruit_error_mm": 26.05,
+  "wrist_ransac_sphere_fit_error_mm": 1.97,
+  "pbvs_grasp_tcp_error_at_frame_142_mm": 2.08,
+  "jaw_capture_tolerance_mm": 8.5,
+  "peak_stem_twist_torque_nm": 0.312,
+  "min_arm_to_slam_module_clearance_mm": 317.6,
+  "canopy_fruit_screening": [
+    {
+      "id": "Fruit_#1",
+      "cielab": [
+        66.2,
+        27.4,
+        59.1
+      ],
+      "ripeness_pct": 94.6,
+      "decision": "PICK_NOW (Grade-A Ripe)"
+    },
+    {
+      "id": "Fruit_#C",
+      "cielab": [
+        48.5,
+        -12.8,
+        26.4
+      ],
+      "ripeness_pct": 24.2,
+      "decision": "SKIP (Unripe Green)"
+    },
+    {
+      "id": "Fruit_#2",
+      "cielab": [
+        63.8,
+        15.9,
+        52.3
+      ],
+      "ripeness_pct": 82.5,
+      "decision": "QUEUE_NEXT (Turn-Color Ripe)"
+    }
+  ]
+}
