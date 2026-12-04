@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520"><rect width="100%" height="100%" fill="white"/>
+<text x="35" y="30" dominant-baseline="central" font-size="38" font-family="SimSun,serif" fill="#21353D">六个旋转自由度与独立夹持驱动</text>
+<polyline points="82,445 82,354 183,354 183,445 45,445 225,445" fill="none" stroke="#21353D" stroke-width="8"/>
+<polyline points="132,354 195,299 395,145 650,286 847,239" fill="none" stroke="#21353D" stroke-width="16"/>
+<circle cx="132" cy="354" r="14" fill="white" stroke="#21675C" stroke-width="4"/>
+<circle cx="195" cy="299" r="14" fill="white" stroke="#21675C" stroke-width="4"/>
+<circle cx="395" cy="145" r="14" fill="white" stroke="#21675C" stroke-width="4"/>
+<circle cx="650" cy="286" r="14" fill="white" stroke="#21675C" stroke-width="4"/>
+<circle cx="847" cy="239" r="14" fill="white" stroke="#21675C" stroke-width="4"/>
+<polyline points="495,185 492,205 525,224 537,207" fill="none" stroke="#21675C" stroke-width="7"/>
+<polyline points="770,241 778,270" fill="none" stroke="#21675C" stroke-width="9"/>
+<polyline points="847,239 927,193 978,203" fill="none" stroke="#21353D" stroke-width="8"/>
+<polyline points="847,239 946,266 985,244" fill="none" stroke="#21353D" stroke-width="8"/>
+<circle cx="974" cy="225" r="24" fill="#F5D7A8" stroke="#9A5121" stroke-width="4"/>
+<polyline points="127,364 200,388 218,396" fill="none" stroke="#526369" stroke-width="3"/>
+<text x="225" y="402" dominant-baseline="central" font-size="31" font-family="SimSun,serif" fill="#21353D">基座回转</text>
+<polyline points="197,299 105,249" fill="none" stroke="#526369" stroke-width="3"/>
+<text x="30" y="213" dominant-baseline="central" font-size="31" font-family="SimSun,serif" fill="#21353D">肩俯仰</text>
+<polyline points="394,145 345,98" fill="none" stroke="#526369" stroke-width="3"/>
+<text x="252" y="78" dominant-baseline="central" font-size="31" font-family="SimSun,serif" fill="#21353D">肘俯仰</text>
+<polyline points="516,203 551,126" fill="none" stroke="#526369" stroke-width="3"/>
+<text x="553" y="108" dominant-baseline="central" font-size="31" font-family="SimSun,serif" fill="#21353D">小臂滚转</text>
+<polyline points="650,286 699,348" fill="none" stroke="#526369" stroke-width="3"/>
+<text x="680" y="382" dominant-baseline="central" font-size="31" font-family="SimSun,serif" fill="#21353D">腕俯仰</text>
+<polyline points="775,258 797,172" fill="none" stroke="#526369" stroke-width="3"/>
+<text x="767" y="137" dominant-baseline="central" font-size="31" font-family="SimSun,serif" fill="#21353D">末端自转</text>
+<text x="50" y="491" dominant-baseline="central" font-size="30" font-family="SimSun,serif" fill="#21353D">升降塔顶平台</text>
+<polyline points="1051,72 1051,452" fill="none" stroke="#D1DAD8" stroke-width="3"/>
+<text x="1090" y="97" dominant-baseline="central" font-size="36" font-family="SimSun,serif" fill="#21675C">摘果动作</text>
+<text x="1090" y="172" dominant-baseline="central" font-size="29" font-family="SimSun,serif" fill="#21353D">1  对准果心，沿通道接近</text>
+<text x="1090" y="254" dominant-baseline="central" font-size="29" font-family="SimSun,serif" fill="#21353D">2  闭合柔性指，确认夹持</text>
+<text x="1090" y="336" dominant-baseline="central" font-size="29" font-family="SimSun,serif" fill="#21353D">3  末端限扭旋转，确认脱柄</text>
+<text x="1090" y="418" dominant-baseline="central" font-size="29" font-family="SimSun,serif" fill="#21353D">4  退离树冠，再回斗放果</text>
+</svg>
