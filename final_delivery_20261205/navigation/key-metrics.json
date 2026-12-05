@@ -1,0 +1,59 @@
+{
+  "nominal": {
+    "lidar_success": 6,
+    "runs": 6,
+    "localization_rmse_cm_min_med_max": [
+      4.608973263503168,
+      4.9478740026476284,
+      6.491526334169412
+    ],
+    "same_path_odometry_rmse_m_min_med_max": [
+      0.9864691742439733,
+      1.4864036870075816,
+      1.6365358008703326
+    ],
+    "tracking_rmse_cm_min_med_max": [
+      1.7250333081538178,
+      1.9386774940368214,
+      2.0687945673189523
+    ],
+    "resume_cm_min_med_max": [
+      2.310395323552724,
+      3.306785666646357,
+      7.465749561841905
+    ],
+    "yaw_rmse_deg_min_med_max": [
+      0.49005578476893613,
+      0.5452725964939531,
+      0.6542735686487243
+    ],
+    "tracking_p95_cm_min_med_max": [
+      3.2479167425818765,
+      3.8992553898299365,
+      4.353947671611174
+    ]
+  },
+  "stress": {
+    "lidar_success": 3,
+    "runs": 3,
+    "localization_rmse_cm_min_med_max": [
+      6.542772249301576,
+      7.251253639527272,
+      8.51248043126548
+    ],
+    "tracking_rmse_cm_min_med_max": [
+      2.4946596172621667,
+      2.5504911270409125,
+      2.7438407727824536
+    ],
+    "resume_cm_min_med_max": [
+      4.295468196086056,
+      4.64886380384918,
+      4.685189008580791
+    ]
+  },
+  "independent_odometry_safety_stops": 9,
+  "lidar_min_footprint_margin_m": 0.65502734573075,
+  "lidar_checks_used": 1961,
+  "lidar_checks_attempted": 4111
+}

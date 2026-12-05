@@ -1,0 +1,1061 @@
+{
+  "source": "C:\\Users\\zyj\\Desktop\\11\\outputs\\总装2_前置雷达与腕部相机\\总装2_果园_前置雷达与腕部相机.blend",
+  "source_sha256": "6c44e3a5f371809b653387f4f1b8fa38bb2e6ba0f750987bea2a61444a5fe1d0",
+  "blender": "4.5.16 LTS",
+  "scene": "总装2｜低冠柑橘园定向观察",
+  "frame": 60,
+  "shape_yx": [
+    360,
+    620
+  ],
+  "x0": -8.5,
+  "y0": -3.5,
+  "resolution_m": 0.05,
+  "z_world_m": [
+    0.26,
+    0.337,
+    0.42
+  ],
+  "occupied_cells": 791,
+  "occupied_by_layer": [
+    503,
+    552,
+    632
+  ],
+  "segments_by_layer": [
+    2042,
+    2934,
+    3975
+  ],
+  "gates": {
+    "-6.2": {
+      "segment_y_m": [
+        0,
+        10.5
+      ],
+      "minimum_clearance_m": 1.8000000000000003,
+      "closest_occupied_cell_center_m": [
+        -4.375,
+        1.7750000000000004
+      ],
+      "corridor_clear_for_0_55m_radius": true
+    },
+    "17.7": {
+      "segment_y_m": [
+        0,
+        10.5
+      ],
+      "minimum_clearance_m": 1.2500000000000022,
+      "closest_occupied_cell_center_m": [
+        18.975,
+        2.575
+      ],
+      "corridor_clear_for_0_55m_radius": true
+    }
+  },
+  "objects_with_intersections": [
+    {
+      "instance": "卸匣台｜后端挡块",
+      "mesh": "卸匣台｜后端挡块",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角",
+      "mesh": "折叠周转箱｜护角",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.001",
+      "mesh": "折叠周转箱｜护角.001",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.002",
+      "mesh": "折叠周转箱｜护角.002",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.003",
+      "mesh": "折叠周转箱｜护角.003",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜透气侧壁.002",
+      "mesh": "折叠周转箱｜透气侧壁.002",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋",
+      "mesh": "折叠周转箱｜加强筋",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.001",
+      "mesh": "折叠周转箱｜加强筋.001",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.002",
+      "mesh": "折叠周转箱｜加强筋.002",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜透气侧壁.005",
+      "mesh": "折叠周转箱｜透气侧壁.005",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.003",
+      "mesh": "折叠周转箱｜加强筋.003",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.004",
+      "mesh": "折叠周转箱｜加强筋.004",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.005",
+      "mesh": "折叠周转箱｜加强筋.005",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边透气壁.002",
+      "mesh": "折叠周转箱｜短边透气壁.002",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋",
+      "mesh": "折叠周转箱｜短边立筋",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.001",
+      "mesh": "折叠周转箱｜短边立筋.001",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边透气壁.005",
+      "mesh": "折叠周转箱｜短边透气壁.005",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.002",
+      "mesh": "折叠周转箱｜短边立筋.002",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.003",
+      "mesh": "折叠周转箱｜短边立筋.003",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜底.001",
+      "mesh": "折叠周转箱｜底.001",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        0
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.004",
+      "mesh": "折叠周转箱｜护角.004",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.005",
+      "mesh": "折叠周转箱｜护角.005",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.006",
+      "mesh": "折叠周转箱｜护角.006",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜护角.007",
+      "mesh": "折叠周转箱｜护角.007",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜透气侧壁.007",
+      "mesh": "折叠周转箱｜透气侧壁.007",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        0,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.006",
+      "mesh": "折叠周转箱｜加强筋.006",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.007",
+      "mesh": "折叠周转箱｜加强筋.007",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.008",
+      "mesh": "折叠周转箱｜加强筋.008",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜透气侧壁.010",
+      "mesh": "折叠周转箱｜透气侧壁.010",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        0,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.009",
+      "mesh": "折叠周转箱｜加强筋.009",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.010",
+      "mesh": "折叠周转箱｜加强筋.010",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜加强筋.011",
+      "mesh": "折叠周转箱｜加强筋.011",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边透气壁.007",
+      "mesh": "折叠周转箱｜短边透气壁.007",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        0,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.004",
+      "mesh": "折叠周转箱｜短边立筋.004",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.005",
+      "mesh": "折叠周转箱｜短边立筋.005",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边透气壁.010",
+      "mesh": "折叠周转箱｜短边透气壁.010",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        0,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.006",
+      "mesh": "折叠周转箱｜短边立筋.006",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "折叠周转箱｜短边立筋.007",
+      "mesh": "折叠周转箱｜短边立筋.007",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "箱号牌.001",
+      "mesh": "箱号牌.001",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        0,
+        0,
+        24
+      ]
+    },
+    {
+      "instance": "站牌｜镀锌方管",
+      "mesh": "站牌｜镀锌方管",
+      "category": "05 田头工位　滚筒卸匣与周转箱",
+      "segment_counts": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T01",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T02",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        52,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T03",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T04",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T05",
+      "mesh": "树型 A3 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T06",
+      "mesh": "树型 A2 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T07",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        52
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T08",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        52
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T09",
+      "mesh": "树型 A2 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        28,
+        44,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T10",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T11",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R01 T12",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 01  行距3.50m",
+      "segment_counts": [
+        26,
+        52,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T01",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T02",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        56
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T03",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T04",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T05",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        52
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T06",
+      "mesh": "树型 A3 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T07",
+      "mesh": "树型 A2 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        28,
+        40,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T08",
+      "mesh": "树型 A2 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T09",
+      "mesh": "树型 A3 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T10",
+      "mesh": "树型 A2 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        48,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T11",
+      "mesh": "树型 A4 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R02 T12",
+      "mesh": "树型 A1 / 树干、果枝与果梗",
+      "category": "02 果树 02  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T01",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T02",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        40,
+        56
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T03",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T04",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        28,
+        40,
+        48
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T05",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T06",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        28,
+        40,
+        56
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T07",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T08",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        44,
+        56
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T09",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T10",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T11",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        28,
+        36,
+        52
+      ]
+    },
+    {
+      "instance": "柑橘 R03 T12",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 03  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        81
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T01",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T02",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        28,
+        44,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T03",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T04",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T05",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T06",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T07",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T08",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T09",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T10",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T11",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        28,
+        44,
+        52
+      ]
+    },
+    {
+      "instance": "柑橘 R05 T12",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 05  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T01",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T02",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        66
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T03",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        32,
+        52,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T04",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T05",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T06",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T07",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T08",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        70
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T09",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T10",
+      "mesh": "树型 B2 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        28,
+        42,
+        60
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T11",
+      "mesh": "树型 B1 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    },
+    {
+      "instance": "柑橘 R07 T12",
+      "mesh": "树型 B3 / 树干、果枝与果梗",
+      "category": "02 果树 07  行距3.50m",
+      "segment_counts": [
+        26,
+        42,
+        58
+      ]
+    }
+  ],
+  "included": "Evaluated world-space orchard-tree collection instances including branches, foliage and fruit wherever they physically cross a plane; fixed headland station meshes and stationary station props; shelterbelt instances within bounds.",
+  "excluded": "Vehicle, rolling shuttle and carried goods, sensors, visual terrain, grass, fine gravel, mountain backdrop and camera rigs.",
+  "interpretation": "Geometry-referenced static obstacle grid at three world Z heights, with no artificial tree walls. Polygons from mesh-plane intersections are rasterized into crossed cells and paired-scanline interiors. This reference is not a SLAM reconstruction or a measured sensor return. Exact cross-section segments on each level are provided for simulated occluded first-return raycasting. Use middle layer for the nominal single-plane scanner."
+}
